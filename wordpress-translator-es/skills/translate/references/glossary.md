@@ -94,7 +94,7 @@ Obligatorio. Formato: término inglés (categoría) → traducción — nota. La
 - content (noun) → contenido — No usar «contenidos»
 - contributor (noun) → colaborador — Role Contributor -> Perfil de colaborador
 - convenience store (expression) → tienda de proximidad — Frase muy utilizada por las IAs, nada utilizada en España. Usa 'tienda de proximidad'
-- cookie (noun) → cookie — Plural «Cookies». No se traduce.
+- cookie (noun) → cookie — Plural «cookies». No se traduce.
 - copyright (noun) → copyright — No se traduce
 - core (noun) → núcleo — Se suele referir al núcleo de WordPress
 - cornerstone (noun) → esencial — Normalmente se refiere a contenido esencial (cornerstone content)
