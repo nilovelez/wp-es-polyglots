@@ -31,6 +31,7 @@ Obligatorio. Formato: término inglés (categoría) → traducción — nota. La
 - backlink (noun) → retroenlace
 - backorder (noun) → reserva
 - backup (noun) → copia de seguridad
+- backup code (noun) → código de respaldo — El código que se usa cuando falla el principal (verificación en dos pasos), no una copia de seguridad: no usar «código de copia de seguridad».
 - bad words (expression) → palabras malsonantes — No usar «malas palabras»
 - badge (noun) → insignia / acreditación / distinción — «Insignia» encaja sobre todo en productos (el cartelito de «en oferta»). Para el globo con un contador junto a un elemento del menú, «distintivo» también vale.
 - banner (noun) → banner — No se traduce

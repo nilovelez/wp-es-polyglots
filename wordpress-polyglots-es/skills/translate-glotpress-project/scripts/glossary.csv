@@ -510,3 +510,4 @@ default,por defecto,noun,No usar «predeterminado».
 default,por defecto,adjective,No usar «predeterminado».
 invoice,factura,noun,También se admite «recibo» según el contexto.
 passkey,llave de acceso,noun,
+backup code,código de respaldo,noun,"El código que se usa cuando falla el principal (verificación en dos pasos), no una copia de seguridad: no usar «código de copia de seguridad»."
