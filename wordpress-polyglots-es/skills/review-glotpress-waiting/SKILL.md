@@ -7,6 +7,8 @@ description: Review the translations waiting for approval in a translate.wordpre
 
 Needs the `wordpress-translator-es` plugin. You never upload or approve anything: the user does.
 
+First read `production.md` in this skill's folder and follow it: it says how to handle several URLs, stable and dev, odd URLs, the checks after the skill, rejects and the report. Run each round in its own folder, as it says.
+
 1. Run, with `<skill>` this skill's folder:
 
    ```
@@ -16,4 +18,4 @@ Needs the `wordpress-translator-es` plugin. You never upload or approve anything
    Any form of the project URL works (with filters, with or without `es/default`). If it prints `STOP`, do what it says.
 2. If it names one file, use the `review` skill of `wordpress-translator-es` on it and follow that skill fully.
 3. If it names several parts, do exactly what it prints: one subagent per part, one after another, never in parallel, each using the `review` skill on its part; then `merge`. A part is never done in this conversation, so that each one starts with a clean context. The user asking for this review is already the request for these subagents: start them without asking for permission.
-4. Answer as the `review` skill says (the merged file and the doubts of all the parts), and add the import URL that `prepare` printed.
+4. Answer as the `review` skill says (the merged file and the doubts of all the parts), and add the links that `prepare` printed, in the report format of `production.md`.

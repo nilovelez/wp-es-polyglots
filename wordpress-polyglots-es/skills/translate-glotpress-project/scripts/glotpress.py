@@ -298,6 +298,21 @@ def _url_name(url):
     return name, path, f'https://translate.wordpress.org/projects/{path}/es/default/import-translations/'
 
 
+def _links(path, translate):
+    """The other links of the answer: the user's own waiting strings after the import (where they
+    approve them) and, for a review, the whole waiting batch (where they reject it). The username
+    comes from WPORG_USER; without it the link keeps a placeholder for the agent to fill."""
+    base = f'https://translate.wordpress.org/projects/{path}/es/default/'
+    user = os.environ.get('WPORG_USER', '').strip() or '<USERNAME>'
+    out = [f'After the import, the user approves their own strings here: {base}?filters%5Bstatus%5D=waiting'
+           f'&filters%5Buser_login%5D={user}&sort%5Bby%5D=priority&sort%5Bhow%5D=desc']
+    if user == '<USERNAME>':
+        out.append('Replace <USERNAME> with the user\'s wordpress.org username. If you do not know it, ask once.')
+    if not translate:
+        out.append(f'To reject the batch whole: {base}?filters%5Btranslated%5D=yes&filters%5Bstatus%5D=waiting')
+    return out
+
+
 def cmd_prepare(args):
     """prepare <project URL> [--translate] [--window N] [--force]"""
     import shutil
@@ -305,7 +320,7 @@ def cmd_prepare(args):
     translate = '--translate' in args
     window = int(args[args.index('--window') + 1]) if '--window' in args else 1_000_000
     url = [a for i, a in enumerate(args) if not a.startswith('--') and args[i - 1] != '--window'][0]
-    name, _, imp = _url_name(url)
+    name, path, imp = _url_name(url)
     skill = 'translate' if translate else 'review'
     tmp = tempfile.mkdtemp()
     try:
@@ -326,6 +341,7 @@ def cmd_prepare(args):
         if ('FORMAL REGISTER THROUGHOUT' in pre or 'SEARCH AND REPLACE WITHOUT CARE' in pre or spanish) \
                 and '--force' not in args:
             print(pre)
+            print(_links(path, translate)[-1])
             print('STOP: these numbers point to a batch to reject whole. Show the user the numbers above and the sample, '
                   'and ask whether to review it or reject it whole. Do nothing else until they answer; if they say '
                   f'review it, run: {_py()} {os.path.abspath(__file__)} prepare {url} --force')
@@ -357,6 +373,8 @@ def cmd_prepare(args):
         print(f'If you cannot start subagents, tell the user, and offer to {skill} one part per new conversation '
               'and then run merge.')
     print(f'When the skill gives the file, add this import URL to your answer: {imp}')
+    for line in _links(path, translate):
+        print(line)
 
 
 MAX_PART = 500  # strings per session: past this a small model starts skipping rules it has loaded (round 42)

@@ -10,7 +10,8 @@ wordpress-translator-es/  base skills translate and review: a .po in, a .po out.
                       rules) and resources/agent-appendix.md, concatenated; links removed
 wordpress-polyglots-es/   GlotPress workflow for moderators, on top of the base skills. Each
                           skill folder gets scripts/: glotpress.py, po_tool.py and the merged
-                          glossary.csv (for the precheck).
+                          glossary.csv (for the precheck), and production.md (how to work with
+                          the moderator: batches, checks, rejects, the report).
 SKILL.md files are written by hand. dist/ (ignored by git) gets one zip per plugin and, for
 claude.ai, one zip per base skill.
 
@@ -129,6 +130,7 @@ def main():
         for f in ('glotpress.py', 'po_tool.py'):
             shutil.copy(os.path.join(scripts, f), sc)
         open(os.path.join(sc, 'glossary.csv'), 'w', encoding='utf-8', newline='').write(merged)
+        shutil.copy(os.path.join(ROOT, 'skill', 'production.md'), os.path.join(WORKFLOW, 'skills', s))
     for plugin in (OUT, WORKFLOW):
         name = os.path.basename(plugin)
         zpath = os.path.join(dist, name + '.zip')

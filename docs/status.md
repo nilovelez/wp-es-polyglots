@@ -1,6 +1,6 @@
 # Status
 
-Last updated: 2026-11-22.
+Last updated: 2026-12-03.
 
 ## Current milestone
 
@@ -12,6 +12,8 @@ Last updated: 2026-11-22.
 4. Installable plugin `wordpress-translator-es/` (2026-11-11): base skills `translate` and `review` (a `.po` in, a `.po` out, with the glossary and the style guide, nothing else). Since 2026-11-22 the GlotPress workflows `translate-glotpress-project` and `review-glotpress-waiting` are a separate plugin on top, `wordpress-polyglots-es/` (download, precheck, split, import URL), and each base skill carries the whole guide and the whole glossary (`glossary.md`), read whole by the model: no pre-selection of glossary entries and no lint hints (see `skill/README.md`, "Architecture"). Personal workflows (where files are left, Poedit training files) stay out of it. `skill/package.py` regenerates it from `resources/` and `po_tool.py`; run it and commit after every change. The reviewer tests it in separate sessions with cheap models and compares it with other moderators' skills; what they learned is merged into it. Since round 34 the training rounds use only this skill, prompted as a real user would (no term lists or exceptions in the prompt); the development `skill/SKILL.md` was removed.
 
 5. New test bench in `bench/` (2026-11-11): cases come only from new rounds reviewed by a human in Poedit (one small round every 3–4 direct rounds, adjusted to review urgency); old rounds are not trusted as reference. Translation rounds use official projects the reviewer picks (core, Meta, popular plugins).
+
+6. Second moderator (2026-12-03): the workflow plugin carries the production rules (`skill/production.md`, copied into each workflow skill: batches, stable and dev, checks, rejects, report) and `prepare` prints the approval and reject links. A moderator who never touched the repository installs the plugins and follows `docs/moderator-setup.md`; their rounds show how the skills behave for a user who is not the maintainer.
 
 M1 (reorganize the repository and document the current state) is done.
 

@@ -43,7 +43,7 @@ Claude Code:
 /plugin install wordpress-polyglots-es@wp-es-polyglots   # optional: GlotPress workflow for moderators
 ```
 
-The workflow plugin needs the base plugin. Or with the zips that `python3 skill/package.py` writes to `dist/`: `wordpress-translator-es.zip` and `wordpress-polyglots-es.zip`.
+The workflow plugin needs the base plugin. Moderators: [docs/moderator-setup.md](docs/moderator-setup.md) has the step by step, from installing to importing. Or with the zips that `python3 skill/package.py` writes to `dist/`: `wordpress-translator-es.zip` and `wordpress-polyglots-es.zip`.
 
 claude.ai (web or desktop app): it takes one skill per zip, so `package.py` also zips the two base skills alone (each one is self-contained): `dist/claude-ai/wordpress-translate-es.zip` and `dist/claude-ai/wordpress-review-es.zip`. Turn on code execution in Settings → Capabilities and upload them under Skills. There you give Claude the `.po` file; downloading from translate.wordpress.org depends on the network access of the sandbox, so the workflow plugin is for Claude Code.
 

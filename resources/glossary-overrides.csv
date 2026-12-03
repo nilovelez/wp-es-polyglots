@@ -33,3 +33,4 @@ blacklist,lista negra,noun,Decisión del equipo es_ES.
 default,por defecto,noun,Decisión del equipo es_ES. No usar «predeterminado».
 default,por defecto,adjective,Decisión del equipo es_ES. No usar «predeterminado».
 invoice,factura,noun,Decisión del equipo es_ES. También se admite «recibo» según el contexto.
+passkey,llave de acceso,noun,Decisión del equipo es_ES.

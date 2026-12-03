@@ -289,6 +289,7 @@ Obligatorio. Formato: término inglés (categoría) → traducción — nota. La
 - padding (noun) → relleno — Término de CSS
 - page (noun) → página
 - parallax (noun) → paralaje
+- passkey (noun) → llave de acceso
 - path (noun) → ruta
 - pattern (noun) → patrón
 - payment gateway (expression) → pasarela de pago

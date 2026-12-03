@@ -509,3 +509,4 @@ blacklist,lista negra,noun,
 default,por defecto,noun,No usar «predeterminado».
 default,por defecto,adjective,No usar «predeterminado».
 invoice,factura,noun,También se admite «recibo» según el contexto.
+passkey,llave de acceso,noun,
