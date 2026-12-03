@@ -15,6 +15,8 @@
 #   cd <sandbox-dir> && claude -p --resume <session_id from the log> "<question>"
 # WORKFLOW=1 also loads the GlotPress workflow plugin (wordpress-polyglots-es), to test it
 # end to end; training rounds test the base skills alone.
+# WPORG_USER (the moderator's wordpress.org username) is inherited by the session, so the
+# workflow builds the approval links without asking; set it outside the repository.
 # Run python3 skill/package.py first, so the zips are current.
 set -e
 REPO=${0:A:h:h}
@@ -41,5 +43,5 @@ claude -p "$2" --model "${4:-haiku}" \
   $([ -z "$KEEP_SESSION" ] && echo --no-session-persistence) \
   --settings '{"autoMemoryEnabled": false}' \
   --allowedTools Read Write Edit Glob Grep Skill "Bash(python3 *)" "Bash(mkdir *)" "Bash(ls *)" \
-    "Bash(msgfmt *)" "Bash(cp *)" "Bash(mv *)" "Bash(wc *)" "Bash(head *)" \
+    "Bash(msgfmt *)" "Bash(cp *)" "Bash(mv *)" "Bash(wc *)" "Bash(head *)" "Bash(curl *)" \
   --output-format stream-json --verbose > "$LOG" 2>&1
