@@ -1,5 +1,5 @@
 en,es,pos,description
-ability,capacidad,noun,No usar habilidad (falso amigo)
+ability,capacidad,noun,No usar «habilidad» (falso amigo)
 about,acerca de,adverb,"Preferimos «Acerca de» antes que «Sobre», pero dependerá del contexto. 
 «Acerca del tema Baskerville»
 «Sobre el autor»"
@@ -24,8 +24,8 @@ aside,minientrada,noun,
 aspect ratio,relación de aspecto,expression,
 attachment,adjunto,noun,
 attributes,atributos,noun,
-authenticate,identificar,verb,"NO usar autenticar, autentificar ni cosas similares"
-authentication,identificación,noun,"No usar autenticación, autentificación y similares"
+authenticate,identificar,verb,No usar autenticar ni autentificar
+authentication,identificación,noun,No usar autenticación ni autentificación
 author,autor,noun,
 autosave,autoguardado,noun,
 backend,administración / escritorio,noun,
@@ -38,7 +38,9 @@ BCC,CCO,noun,"No dejar la abreviatura en inglés de Blind Carbon Copy, ponerla e
 benefit,ventaja,noun,
 bill,factura,noun,
 billing,facturación,noun,
-bitrate,bitrate,noun,No se traduce
+black list,lista negra,noun,
+blacklist,añadir a los bloqueados,verb,
+blacklisted,bloqueado,adjective,
 blockquote,cita,noun,
 blog,blog,noun,(No se traduce)
 blueprint,modelo,noun,"Se refiere a modelos (como bocetos) de instalación, de WordPress, WooCommerce y otros, para reutilizar en otras instalaciones."
@@ -59,7 +61,7 @@ by clicking,al hacer clic,expression,
 canvas,lienzo,noun,
 capability,capacidad,noun,
 caption,leyenda,noun,Es el texto conocido como pie de foto
-cart,carrito,noun,No usar carro ni cesta
+cart,carrito,noun,No usar «carro» ni «cesta»
 case sensitive,distingue entre mayúsculas y minúsculas,expression,
 category,categoría,noun,
 changelog,registro de cambios,noun,
@@ -82,14 +84,14 @@ collation,cotejo,noun,
 comic,tebeo,noun,
 comment,comentario,noun,
 comment,comentar,verb,
-commit,commit ,noun,(No se traduce)
+commit,commit ,noun,No se traduce
 commit,hacer commit,verb,
 computer,ordenador,noun,No usar computador o computadora
 contact with your host,contacta con tu alojamiento,expression,
 content,contenido,noun,No usar «contenidos»
-contributor,colaborador,noun,Role Contributor -> Perfil de colaborador
+contributor,colaborador,noun,
 convenience store,tienda de proximidad,expression,"Frase muy utilizada por las IAs, nada utilizada en España. Usa 'tienda de proximidad'"
-cookie,cookie,noun,Plural «cookies». No se traduce.
+cookie,cookie,noun,Plural «Cookies». No se traduce.
 copyright,copyright,noun,No se traduce
 core,núcleo,noun,Se suele referir al núcleo de WordPress
 cornerstone,esencial,noun,Normalmente se refiere a contenido esencial (cornerstone content)
@@ -103,8 +105,7 @@ curated,seleccionado,expression,Se refiere a la selección de contenidos (conten
 curation,selección,adverb,Se refiere a la selección de contenidos (content curation)
 curator,seleccionador,noun,Se refiere a la selección de contenidos (content curator) en redes sociales
 custom CSS,CSS personalizado,noun,
-custom post type,tipo de contenido personalizado,noun,"Decidido por votación popular aquí:
-https://twitter.com/wp_es/status/684352383267270656"
+custom post type,tipo de contenido personalizado,noun,
 customer,cliente,noun,
 customize,personalizar,verb,
 Customizer,Personalizador,noun,
@@ -116,7 +117,7 @@ delete,borrar,verb,
 deprecate,descarta,verb,
 deprecated,obsoleto,adjective,
 deselect,anular selección,noun,No usar «deseleccionar» o similares
-designation,nombramiento,noun,
+designation,designación,noun,«nombramiento» solo cuando se designa a una persona para un cargo.
 disable,desactivar,verb,
 disabled,desactivado,adverb,
 discontinued,en desuso,adjective,
@@ -139,6 +140,7 @@ enabled,activado / activo,adverb,
 encrypt,cifrar,verb,No usar encriptar
 encrypted,cifrado,adjective,No usar encriptado
 encryption,cifrado,noun,No usar encriptación
+endpoint,punto de conexión,noun,
 engagement,participación,noun,
 entries,entradas / registros,noun,Si se refiere a datos almacenados es mejor usar registros
 entry,entrada / registro,noun,Si se refiere a un dato almacenado es mejor usar registro
@@ -153,16 +155,18 @@ expires,caduca,noun,No usar «expira»
 "F jS, Y",j \d\e F \d\e Y,expression,Formato de fecha al español
 fancy permalink,enlace permanente amigable,noun,
 FAQ,FAQ,noun,No se traduce.
-feature,característica,noun,"Por defecto, traducir por «característica», aunque en muchas ocasiones será más preciso «función»"
+feature,función / funcionalidad / característica,noun,
 feature,destacar,verb,
-fee,cuota,noun,WooCommerce
+featured,destacado/a,noun,
+fee,cuota / comisión,noun,"En WooCommerce, «cuota». Lo que cobra una pasarela de pago, «comisión»."
 feed,feed,noun,No se traduce. Se refiere al feed RSS.
 feedback,respuesta / comentario / opinión,noun,
 feel free,no dudes,expression,No traducir literal como «siéntete libre»
 file,archivo,noun,
 firewall,cortafuegos,noun,
 fix,corrección,noun,
-fixed,corregido,expression,
+fixed,fijo,adjective,"Un valor que no cambia (importe fijo, comisión fija, posición fija)."
+fixed,corregido,adverb,
 footer,pie de página,noun,
 front page,página de inicio,noun,
 front-end,portada / vista pública,noun,
@@ -170,7 +174,7 @@ frontend,portada / vista pública / parte pública,noun,
 Full Site Editing,edición completa del sitio,expression,
 fuzzy,impreciso/a,noun,
 gallery,galería,noun,
-gamification,ludificación,noun,Mejor ludificación: https://www.fundeu.es/recomendacion/ludificacion-mejor-que-gamificacion-como-traduccion-de-gamification-1390/
+gamification,ludificación,noun,
 gateway,pasarela,noun,Se refiere a pasarelas de pago
 GDPR,RGPD,noun,Es masculino: «el RGPD» porque se refiere al «Reglamento general de protección de datos»
 get started,primeros pasos,expression,
@@ -182,7 +186,7 @@ hardening,refuerzo,noun,
 header,cabecera,noun,
 heading,encabezado,noun,
 headline,titular,noun,
-hero,Sección destacada,noun,"Se refiere a secciones, imágenes o bloques que ocupan toda la pantalla"
+hero,sección destacada,noun,"Se refiere a secciones, imágenes o bloques que ocupan toda la pantalla"
 hide,ocultar,verb,No usar «esconder»
 holder,titular,noun,Cuando se habla del titular de una tarjeta o cuenta de banco «account holder» «card holder»
 home,inicio / página de inicio,noun,
@@ -202,7 +206,7 @@ in order to,para,expression,
 in the background,en segundo plano,expression,
 inline,integrado,adjective,
 integer,número entero,noun,
-invalid,no válido,noun,No utilizar: Inválido (Incorrecto).
+invalid,no válido,adjective,No utilizar «inválido»
 is missing,falta,expression,
 is not writable,no tiene permisos de escritura,expression,
 is writable,tiene permisos de escritura,expression,
@@ -228,11 +232,13 @@ link,enlace,noun,"no usar «link», «vínculo» ni «liga»"
 link juice,zumo de enlaces,expression,
 listing,anuncio / catálogo / ficha,noun,"De forma general usar «anuncio(s)», si es un catálogo de clasificados se puede usar «catálogo» y en casos particulares (ofertas de empleo, etc) usar el adecuado al producto: «oferta», «inmueble», etc"
 locale,configuración regional,noun,
+location,ubicación,noun,
 log,registro,noun,
 log in,acceder,verb,
 log out,salir,verb,
 logged in,conectado,noun,
 logged out,desconectado,noun,
+login,acceso,noun,No utilizar «inicio de sesión».
 login,acceder / acceso,verb,"Usar «Acceder» cuando sea
 1) una etiqueta de un botón, cuando se haga la acción de acceder al pulsarlo.
 2) se refiera en un texto a la acción de acceder.
@@ -251,8 +257,10 @@ mapping,asignación,expression,No usar «mapeo»
 marketplace,mercado,noun,
 masonry,mosaico,adjective,Los diseños masonry son aquellos que simulan un muro de ladrillos que encajan unos sobre otros.
 membership,membresía,noun,
-merchant,vendedor,noun,Hay varias acepciones aceptables según la RAE pero la de uso más común y natural es 'vendedor'
+merchant,vendedor,noun,"En nombres de producto (Merchant Center, Merchant API) no se traduce."
 meta box,caja meta,expression,
+meta description,meta description,expression,"Se refiere a una etiqueta meta específica para SEO, denominada así, no sustituye a la descripción o el extracto, aunque puedan coincidir. No traducir."
+meta title,meta title,expression,"Se refiere a una etiqueta meta específica para SEO, denominada así, no sustituye al título. No traducir."
 metabox,caja meta,noun,
 minification,minimización,noun,No usar «minimificación» o similares
 minify,minimizar,noun,No usar «minificar» o similares
@@ -273,14 +281,14 @@ notice,aviso,noun,
 notification,aviso,noun,No usar «notificación»
 notify,avisar,verb,No usar «notificar»
 object,objeto,noun,
-OK,Aceptar,expression,
+OK,aceptar,expression,"En acciones, «aceptar». Como estado de una comprobación, «correcto»."
 on hover,al pasar el cursor,expression,
 onboarding,puesta en marcha,noun,"Proceso de bienvenida para ajustes iniciales de algunos plugins, como WooCommerce"
-only,solo,adjective,RAE: https://www.rae.es/espanol-al-dia/el-adverbio-solo-y-los-pronombres-demostrativos-sin-tilde
-only,solo / solamente,adverb,RAE: https://www.rae.es/espanol-al-dia/el-adverbio-solo-y-los-pronombres-demostrativos-sin-tilde
-Oops,Vaya,noun,
+only,solo,adjective,
+only,solo / solamente,adverb,
 Oops,¡Vaya!,expression,Exclamación
-options,opciones,noun,No utilizar: Ajustes (Incorrecto)
+option,opción,noun,No utilizar «ajuste»
+options,opciones,noun,No utilizar «ajustes»
 order,pedido / orden,noun,"En una tienda online, como nombre se refiere al «pedido», pero en ocasiones también al orden de elementos. Según contexto."
 order,pedir / encargar / realizar pedido / ordenar,verb,Usar «ordenar» solo para referirse al orden de elementos. Si es en una tienda siempre se refiere a algo relacionado con pedidos 
 packing slip,albarán,expression,
@@ -299,23 +307,21 @@ pixel,píxel,noun,Con tilde
 pixels,píxeles,noun,Con tilde
 place order,realizar pedido,expression,
 placeholder,marcador de posición,noun,
+playground,zona de pruebas,noun,"WordPress Playground (el producto) no se traduce: «Playground», «el servidor web de Playground»."
 plugin,plugin,noun,No se traduce
 plugins,plugins,noun,no se traduce
 pop-up,mensaje / ventana emergente,noun,
 popup,mensaje / ventana emergente,noun,
-portfolio,porfolio,noun,https://www.fundeu.es/consulta/portfolio-863/
+portfolio,porfolio,noun,no usar portfolio ni portafolio
 POS,TPV,noun,Por «Terminal Punto de Venta» (del inglés «Point Of Sale»)
 post,entrada,noun,
-post type,tipo de contenido,noun,"Hay varios tipos de contenido (entradas, páginas, etc)
-
-Decidido por votación popular aquí:
-https://twitter.com/wp_es/status/684352383267270656"
+post type,tipo de contenido,noun,
 post types,tipos de contenido,expression,
 posts,entradas,noun,
 powered by,funciona con,expression,
 powerful,potente,noun,No usar «poderoso»
 preloader,indicador de carga,noun,
-preset,preajuste,noun,
+preset,preajuste,noun,"para importes o valores, «predefinido»."
 preview,vista previa,noun,
 preview,previsualizar,verb,
 previous,anterior,noun,
@@ -328,7 +334,7 @@ proudly Powered by WordPress,funciona gracias a WordPress,expression,Traducción
 Publicize,Divulgar,noun,El módulo de Jetpack
 push notifications,avisos instantáneos,expression,Se refiere a los avisos emergentes de aplicaciones móviles principalmente
 query,consulta,noun,
-QuickPress,ublicación rápida,noun,
+QuickPress,publicación rápida,noun,
 quiz,cuestionario,noun,No usar examen
 quotation,presupuesto,noun,
 quote,cita / presupuesto,noun,"Según contexto, en temas de comercio se refiere a pedir un presupuesto"
@@ -341,7 +347,7 @@ recipient,destinatario,noun,Se refiere al destinatario de un correo electrónico
 refactor,reprogramar / rediseñar,verb,Según el contexto (programación/diseño) usar una traducción u otra.
 refund,reembolso,noun,
 refund,reembolsar,verb,
-release,versión,noun,No confudir con Released --> Lanzamiento
+release,versión,noun,"No confundir con released, «lanzamiento»."
 removal,eliminación,expression,
 remove,quitar / eliminar,verb,"Casi siempre usar «quitar». Usar «eliminar» cuando es un borrado físico (usuarios, cookies, plugins, etc)"
 render,procesar / mostrar,verb,"Usar según el contexto. En programación usar «procesar», cuando se refiere a mostrar elementos en una página usar «mostrar»"
@@ -353,7 +359,7 @@ resource,recurso,noun,
 responsive,adaptable,noun,
 retrieve,recuperar,verb,
 review,reseña / valoración,noun,Depende del contexto se usa reseña (foros) o valoración (directorio de plugins y temas)
-roles,perfiles,noun,
+role,rol,noun,
 rollback,retroceso,noun,
 rollback,retroceder,verb,
 RSS Feed,feed RSS,noun,
@@ -361,7 +367,7 @@ safe mode,modo seguro,noun,
 salary,sueldo,noun,
 sale,oferta,noun,
 sandbox,entorno de pruebas,noun,
-save,"guardar o ahorrar, según contexto",verb,No utilizar: Salvar (incorrecto)
+save,"guardar o ahorrar, según contexto",verb,No utilizar «salvar» (incorrecto)
 scan,explorar,verb,
 scan,exploración,noun,
 schema,schema,noun,"Referido a metadatos estructurados, no se traduce"
@@ -371,8 +377,8 @@ scroll,desplazamiento,noun,
 sender,remitente,noun,Se refiere al que envía un correo electrónico
 set,establecer,verb,
 set,conjunto,noun,
-setting,ajuste,noun,
-settings,ajustes,noun,No utilizar: Opciones (Incorrecto)
+setting,ajuste,noun,no utilizar «opción>
+settings,ajustes,noun,no  utilizar «opciones>
 ship,enviar,verb,
 shipping,envío,noun,
 shortcode,shortcode,noun,No se traduce
@@ -414,6 +420,7 @@ successful,correcto,noun,
 successfully,correctamente,adverb,
 suite,solución completa,noun,Por ejemplo: «Office apps suite» como «Solución completa de aplicaciones de oficina»
 support,es compatible con / dar soporte,verb,Si se refiere a compatibilidad entre versiones/software se traduce como «compatible con» si se refiere a dar ayuda en foros se traduce como «dar soporte»
+supported,compatible,adjective,"«compatible» o «que recibe soporte», nunca «soportado»."
 swag,regalos,noun,
 tab,pestaña,noun,
 tag,etiqueta,noun,
@@ -431,7 +438,7 @@ token,token,noun,(no se traduce)
 tools,herramientas,noun,Nombre de menú principal de WordPress
 tooltip,información emergente,noun,
 topic,debate,noun,"En el contexto de foros y otros, usar «debate». En otros ámbitos puede traducirse por «tema» "
-tour,"recorrido, gira, viaje",noun,No usar «tour». Ref: https://www.rae.es/dpd/tour
+tour,"recorrido, gira, viaje",noun,No usar «tour»
 trackback,trackback,noun,No se traduce
 tracking,seguimiento,noun,
 transient,dato transitorio,noun,
@@ -459,7 +466,7 @@ URI,URI,noun,No se traduce
 URL,URL,noun,No se traduce
 username,nombre de usuario,noun,
 variation,variación,noun,"En el contexto de WooCommerce, no usar «variante»"
-vendor,vendedor,noun,
+vendor,vendedor / proveedor,noun,"En tiendas, siempre «vendedor». En otros contextos puede ser «proveedor»."
 viewport,área visible,noun,"Traducir si es interfaz para el usuario final, no traducir si la interfaz es para programadores"
 walker,walker,noun,No se traduce
 wallet,monedero / billetera / cartera virtual,noun,https://www.fundeu.es/recomendacion/monedero-digital-alternativa-a-wallet/
@@ -467,33 +474,29 @@ warning,advertencia,noun,
 website,sitio web,noun,"También son aceptables «web» y «sitio», según el contexto
 https://www.fundeu.es/consulta/sitio-web-2029/"
 Welcome,Te damos la bienvenida,noun,Para que encaje el saludo para cualquier persona
+white list,lista blanca,noun,
+whitelist,añadir a los admitidos,verb,
+whitelisted,admitido,adjective,
 widget,widget,noun,No se traduce
 wizard,asistente,noun,
 worth,valor,adverb,
 wrapper,envoltura,noun,Se refiere a la envoltura alrededor de las imágenes que funciona como margen de las mismas
 XML-RPC,XML-RPC,noun,No se traduce
 yearly archive,archivo anual,noun,
-zoom in,ampliar / acercar,noun,
-zoom out,reducir / alejar,expression,
-meta title,meta título,expression,"Dos palabras: «Meta título» como etiqueta, «meta título» en mitad de frase."
-meta description,meta descripción,expression,"Dos palabras: «Meta descripción» como etiqueta, «meta descripción» en mitad de frase."
-whitelist,lista blanca,noun,Como verbo (to whitelist) es «añadir a los admitidos»; whitelisted = «admitido».
+zoom in,ampliar / acercar,verb,
+zoom out,reducir / alejar,verb,
 two-factor authentication,identificación en dos pasos,expression,No usar «autenticación de dos factores». La sigla 2FA se deja.
 recurring,periódico,adjective,"Al traducir, usar «periódico»; «recurrente» también se acepta y no es motivo para cambiar una traducción."
-endpoint,endpoint,noun,"En WooCommerce, los endpoints son slugs de la URL del proceso de compra: «variable». En una API (REST endpoints, endpoints de administración) se deja «endpoint» o, según el contexto, «ruta»."
 scope,extensión,noun,"Se refiere a la extensión de la cabecera en una tabla. Valores: col, row, colgroup, rowgroup"
 scope,ámbito,noun,"Alcance de un permiso, un ajuste o una regla («el ámbito de la regla»). «extensión» es solo para la cabecera de una tabla."
 zoom,ampliar / acercar,expression,"Fundeu recomienda usar en español la adaptación «zum», según aconsejan las Academias de la Lengua, pero su uso no está muy extendido.
 https://www.fundeu.es/recomendacion/zum/"
 zoom,ampliación,noun,Como sustantivo («nivel de ampliación»).
-supported,compatible,noun,"Cuando no habla de compatibilidad (p. ej., *supported conflict*, un conflicto que el plugin sabe resolver), se traduce por el sentido."
 page,página,noun,
 clear,vaciar,verb,"«vaciar» es para contenidos (papelera, caché). Para dejar de aplicar un filtro, «quitar» o «limpiar»: *Clear filters* = «Quitar filtros», no «Borrar filtros» ni «Vaciar filtros». Para lo que se dibuja, se selecciona o se escribe (un dibujo, un contorno, un campo) o para elementos sueltos (ejecuciones, pegatinas), «borrar»: *Clear the drawing* = «Borra el dibujo», no «Vacía el dibujo»."
 media,medios,noun,"También *media item* / *media file* = «archivo de medios», no «archivo multimedia»."
 Dashboard,Escritorio,noun,"No utilizar «tablero» o «panel de control». Es el nombre de WordPress; el *dashboard* de un servicio externo, preferentemente «panel», aunque «escritorio» también vale."
-role,perfil,noun,NO usar «rol». Es el nombre de WordPress; los roles de un servicio externo usan el nombre de su interfaz en español («rol: Lector» en Google Analytics).
 social media,redes sociales,expression,En español de España lo normal es «redes sociales».
-playground,zona de pruebas,noun,"WordPress Playground (el producto) no se traduce: «Playground», «el servidor web de Playground»."
 check,marcar / comprobar / revisar,verb,"Según el contexto: marcar una casilla, comprobar un ajuste. «Revisar» también es correcto (revisa los campos, revisa el registro): no cambiarlo por «comprobar»."
 check,cheque,noun,"En comercio, como medio de pago."
 writable,tener permisos de escritura,expression,"También son correctas «se puede escribir» y «permite escritura» (no se puede escribir en la carpeta, la carpeta no permite escritura): no cambiarlas. No usar «escribible»."
@@ -503,7 +506,6 @@ email,correo electrónico,noun,"En textos largos (descripciones, párrafos, preg
 badge,insignia / acreditación / distinción,noun,"«Insignia» encaja sobre todo en productos (el cartelito de «en oferta»). Para el globo con un contador junto a un elemento del menú, «distintivo» también vale."
 toggle,conmutador,noun,«Interruptor» también vale para algo que se enciende y se apaga: no es motivo para cambiar una traducción.
 toggle,cambiar / alternar,verb,
-blacklist,lista negra,noun,
 "Chinese, Simplified",chino simplificado,noun,No «chino (China)». Se traduce la variante que dice el original.
 "Chinese, Traditional",chino tradicional,noun,No «chino (Taiwán)». Se traduce la variante que dice el original.
 default,por defecto,noun,No usar «predeterminado».

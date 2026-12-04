@@ -12,26 +12,26 @@ Estados: **pendiente** (sin proponer) · **propuesta** (enviada al equipo) · **
 
 | Término | Glosario actual | Propuesta | Origen | Estado |
 |---|---|---|---|---|
-| *meta title*, *meta description* | «meta title», «meta description» (no traducir) | «meta título», «meta descripción» | Ronda 11 (AI Blog Writer, #144, #145, #282, #285) | pendiente |
+| *meta title*, *meta description* | «meta title», «meta description» (no traducir) | «meta título», «meta descripción» | Ronda 11 (AI Blog Writer, #144, #145, #282, #285) | descartada |
 | *two-factor authentication* | *two-factor* = «dos pasos»; *authentication* = «identificación» (sin entrada para la expresión) | Añadir la expresión: «identificación en dos pasos»; la sigla 2FA se deja | Ronda 13 (ReportedIP Hive, unas 70 cadenas con «autenticación de dos factores») | pendiente |
-| *whitelist* | Sin entrada | Sustantivo: «lista blanca». Verbo (*to whitelist*): «añadir a los admitidos»; *whitelisted*: «admitido» | Ronda 13 (ReportedIP Hive, 36 cadenas) | pendiente |
+| *whitelist* | Sin entrada | Sustantivo: «lista blanca». Verbo (*to whitelist*): «añadir a los admitidos»; *whitelisted*: «admitido» | Ronda 13 (ReportedIP Hive, 36 cadenas) | publicada |
 | *clear* | «vaciar» (verbo) | Añadir nota: para dejar de aplicar un filtro, «quitar» o «limpiar» (*Clear filters* = «Quitar filtros»); «vaciar» es para contenidos (papelera, caché); para un dibujo, un campo o elementos sueltos, «borrar». En `glossary-overrides.csv` | Rondas 14, 16, 73 y 75 | pendiente |
 | *media item* / *media file* | *media* = «medios» | Añadir: «archivo de medios» (no «archivo multimedia»). En `glossary-overrides.csv` | Ronda 07 (WP Branches for Post, #28, #70) | pendiente |
-| *supported* | «compatible» | Añadir nota: cuando no habla de compatibilidad (p. ej., *supported conflict*, un conflicto que el plugin sabe resolver), se traduce por el sentido. En `glossary-overrides.csv` | Ronda 08 (#2) | pendiente |
-| *endpoint* | «variable» | Revisar: «variable» solo vale para los *endpoints* de WooCommerce (el revisor); en «REST endpoints» o una API, «rutas» o se deja «endpoint». En `glossary-overrides.csv` | Rondas 07 (#82), 13, 20, 40 y 41 | pendiente |
-| *Dashboard*, *role* | «Escritorio», «perfil» | Añadir nota: son los nombres de WordPress. Los roles de un servicio externo usan el nombre de su interfaz en español («rol: Lector» en GA4); su *dashboard*, preferentemente «panel», aunque «escritorio» también vale. En `glossary-overrides.csv` | Rondas 10, 14, 15, 19 y 20 | pendiente |
+| *supported* | «compatible» | Añadir nota: cuando no habla de compatibilidad (p. ej., *supported conflict*, un conflicto que el plugin sabe resolver), se traduce por el sentido. En `glossary-overrides.csv` | Ronda 08 (#2) | publicada |
+| *endpoint* | «variable» | Revisar: «variable» solo vale para los *endpoints* de WooCommerce (el revisor); en «REST endpoints» o una API, «rutas» o se deja «endpoint». En `glossary-overrides.csv` | Rondas 07 (#82), 13, 20, 40 y 41 | publicada |
+| *Dashboard*, *role* | «Escritorio», «perfil» | Añadir nota: son los nombres de WordPress. Los roles de un servicio externo usan el nombre de su interfaz en español («rol: Lector» en GA4); su *dashboard*, preferentemente «panel», aunque «escritorio» también vale. En `glossary-overrides.csv` | Rondas 10, 14, 15, 19 y 20 | publicada |
 | *recurring* | «periódico». Nota: «NO usar recurrente» | Cambiar la nota: se prefiere «periódico», pero «recurrente» también se acepta (no es motivo de rechazo) | Ronda 21 (Gratora, unas 125 cadenas) | pendiente |
 | *scope* | «extensión» (cabecera de tabla) | Añadir acepción: «ámbito» para el alcance de un permiso o ajuste. En `glossary-overrides.csv` | Ronda 20 | pendiente |
 | *zoom* (sustantivo) | Solo el verbo: «ampliar / acercar» | Añadir sustantivo: «ampliación». En `glossary-overrides.csv` | Ronda 16 | pendiente |
 | *social media* | «medios sociales» | Cambiar a «redes sociales», que es lo normal en español de España. En `glossary-overrides.csv` | Ronda 43 (Stedica Surveys, 2 cadenas) | pendiente |
-| *playground* | «zona de pruebas» | Añadir nota: WordPress Playground (el producto) no se traduce: «Playground», «el servidor web de Playground». En `glossary-overrides.csv` | Ronda 58 (Contributor Toolkit, 4 cadenas) | pendiente |
-| *page*, *endpoint* | Entradas duplicadas en el CSV | Dejar una de cada. En `glossary-overrides.csv` | Revisión del CSV | pendiente |
+| *playground* | «zona de pruebas» | Añadir nota: WordPress Playground (el producto) no se traduce: «Playground», «el servidor web de Playground». En `glossary-overrides.csv` | Ronda 58 (Contributor Toolkit, 4 cadenas) | publicada |
+| *page*, *endpoint* | Entradas duplicadas en el CSV | Dejar una de cada. En `glossary-overrides.csv` | Revisión del CSV | publicada |
 | *email* | «correo electrónico» | Añadir nota: en textos largos siempre «correo electrónico»; en cadenas cortas de interfaz, «correo» también vale. En `glossary-overrides.csv` | Ronda 01 | pendiente |
 | *badge* | «acreditación / insignia / distinción» | Añadir nota: «insignia» para productos; para el globo con contador del menú, «distintivo» también vale. En `glossary-overrides.csv` | Revisor, ronda 01 | pendiente |
 | *toggle* (sustantivo) | «conmutador» | Añadir nota: «interruptor» también vale para algo que se enciende y se apaga. En `glossary-overrides.csv` | Revisor | pendiente |
-| *blacklist* | Sin entrada | Añadir: «lista negra». En `glossary-overrides.csv` | Ronda 13 | pendiente |
+| *blacklist* | Sin entrada | Añadir: «lista negra». En `glossary-overrides.csv` | Ronda 13 | publicada |
 | *Chinese, Simplified* / *Traditional* | Sin entrada | Añadir: «chino simplificado», «chino tradicional» (no «chino (China)» ni «chino (Taiwán)»). En `glossary-overrides.csv` | Ronda 11 | pendiente |
-| *QuickPress* | «ublicación rápida» | Corregir la errata: «Publicación rápida» | Revisión del CSV | pendiente |
+| *QuickPress* | «ublicación rápida» | Corregir la errata: «Publicación rápida» | Revisión del CSV | publicada |
 | *deprecate* | «descarta» | Corregir a infinitivo: «descartar» | Revisión del CSV | pendiente |
 | *expire* / *expires* | «caduca», con categoría gramatical incorrecta | Corregir la categoría gramatical | Revisión del CSV | pendiente |
 | *expanse* | «expandir» | Revisar: probablemente es *expand* | Revisión del CSV | pendiente |

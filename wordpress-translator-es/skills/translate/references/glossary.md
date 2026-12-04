@@ -2,7 +2,7 @@
 
 Obligatorio. Formato: término inglés (categoría) → traducción — nota. Las notas también son obligatorias.
 
-- ability (noun) → capacidad — No usar habilidad (falso amigo)
+- ability (noun) → capacidad — No usar «habilidad» (falso amigo)
 - about (adverb) → acerca de — Preferimos «Acerca de» antes que «Sobre», pero dependerá del contexto. «Acerca del tema Baskerville» «Sobre el autor»
 - above the fold (expression) → antes de desplazarse
 - account (noun) → cuenta
@@ -23,8 +23,8 @@ Obligatorio. Formato: término inglés (categoría) → traducción — nota. La
 - aspect ratio (expression) → relación de aspecto
 - attachment (noun) → adjunto
 - attributes (noun) → atributos
-- authenticate (verb) → identificar — NO usar autenticar, autentificar ni cosas similares
-- authentication (noun) → identificación — No usar autenticación, autentificación y similares
+- authenticate (verb) → identificar — No usar autenticar ni autentificar
+- authentication (noun) → identificación — No usar autenticación ni autentificación
 - author (noun) → autor
 - autosave (noun) → autoguardado
 - backend (noun) → administración / escritorio
@@ -39,8 +39,9 @@ Obligatorio. Formato: término inglés (categoría) → traducción — nota. La
 - benefit (noun) → ventaja
 - bill (noun) → factura
 - billing (noun) → facturación
-- bitrate (noun) → bitrate — No se traduce
-- blacklist (noun) → lista negra
+- black list (noun) → lista negra
+- blacklist (verb) → añadir a los bloqueados
+- blacklisted (adjective) → bloqueado
 - blockquote (noun) → cita
 - blog (noun) → blog — (No se traduce)
 - blueprint (noun) → modelo — Se refiere a modelos (como bocetos) de instalación, de WordPress, WooCommerce y otros, para reutilizar en otras instalaciones.
@@ -60,7 +61,7 @@ Obligatorio. Formato: término inglés (categoría) → traducción — nota. La
 - canvas (noun) → lienzo
 - capability (noun) → capacidad
 - caption (noun) → leyenda — Es el texto conocido como pie de foto
-- cart (noun) → carrito — No usar carro ni cesta
+- cart (noun) → carrito — No usar «carro» ni «cesta»
 - case sensitive (expression) → distingue entre mayúsculas y minúsculas
 - category (noun) → categoría
 - changelog (noun) → registro de cambios
@@ -88,14 +89,14 @@ Obligatorio. Formato: término inglés (categoría) → traducción — nota. La
 - comic (noun) → tebeo
 - comment (noun) → comentario
 - comment (verb) → comentar
-- commit (noun) → commit — (No se traduce)
+- commit (noun) → commit — No se traduce
 - commit (verb) → hacer commit
 - computer (noun) → ordenador — No usar computador o computadora
 - contact with your host (expression) → contacta con tu alojamiento
 - content (noun) → contenido — No usar «contenidos»
-- contributor (noun) → colaborador — Role Contributor -> Perfil de colaborador
+- contributor (noun) → colaborador
 - convenience store (expression) → tienda de proximidad — Frase muy utilizada por las IAs, nada utilizada en España. Usa 'tienda de proximidad'
-- cookie (noun) → cookie — Plural «cookies». No se traduce.
+- cookie (noun) → cookie — Plural «Cookies». No se traduce.
 - copyright (noun) → copyright — No se traduce
 - core (noun) → núcleo — Se suele referir al núcleo de WordPress
 - cornerstone (noun) → esencial — Normalmente se refiere a contenido esencial (cornerstone content)
@@ -109,7 +110,7 @@ Obligatorio. Formato: término inglés (categoría) → traducción — nota. La
 - curation (adverb) → selección — Se refiere a la selección de contenidos (content curation)
 - curator (noun) → seleccionador — Se refiere a la selección de contenidos (content curator) en redes sociales
 - custom CSS (noun) → CSS personalizado
-- custom post type (noun) → tipo de contenido personalizado — Decidido por votación popular aquí: https://twitter.com/wp_es/status/684352383267270656
+- custom post type (noun) → tipo de contenido personalizado
 - customer (noun) → cliente
 - customize (verb) → personalizar
 - Customizer (noun) → Personalizador
@@ -124,7 +125,7 @@ Obligatorio. Formato: término inglés (categoría) → traducción — nota. La
 - deprecate (verb) → descarta
 - deprecated (adjective) → obsoleto
 - deselect (noun) → anular selección — No usar «deseleccionar» o similares
-- designation (noun) → nombramiento
+- designation (noun) → designación — «nombramiento» solo cuando se designa a una persona para un cargo.
 - disable (verb) → desactivar
 - disabled (adverb) → desactivado
 - discontinued (adjective) → en desuso
@@ -147,7 +148,7 @@ Obligatorio. Formato: término inglés (categoría) → traducción — nota. La
 - encrypt (verb) → cifrar — No usar encriptar
 - encrypted (adjective) → cifrado — No usar encriptado
 - encryption (noun) → cifrado — No usar encriptación
-- endpoint (noun) → endpoint — En WooCommerce, los endpoints son slugs de la URL del proceso de compra: «variable». En una API (REST endpoints, endpoints de administración) se deja «endpoint» o, según el contexto, «ruta».
+- endpoint (noun) → punto de conexión
 - engagement (noun) → participación
 - entries (noun) → entradas / registros — Si se refiere a datos almacenados es mejor usar registros
 - entry (noun) → entrada / registro — Si se refiere a un dato almacenado es mejor usar registro
@@ -162,16 +163,18 @@ Obligatorio. Formato: término inglés (categoría) → traducción — nota. La
 - F jS, Y (expression) → j \d\e F \d\e Y — Formato de fecha al español
 - fancy permalink (noun) → enlace permanente amigable
 - FAQ (noun) → FAQ — No se traduce.
-- feature (noun) → característica — Por defecto, traducir por «característica», aunque en muchas ocasiones será más preciso «función»
+- feature (noun) → función / funcionalidad / característica
 - feature (verb) → destacar
-- fee (noun) → cuota — WooCommerce
+- featured (noun) → destacado/a
+- fee (noun) → cuota / comisión — En WooCommerce, «cuota». Lo que cobra una pasarela de pago, «comisión».
 - feed (noun) → feed — No se traduce. Se refiere al feed RSS.
 - feedback (noun) → respuesta / comentario / opinión
 - feel free (expression) → no dudes — No traducir literal como «siéntete libre»
 - file (noun) → archivo
 - firewall (noun) → cortafuegos
 - fix (noun) → corrección
-- fixed (expression) → corregido
+- fixed (adjective) → fijo — Un valor que no cambia (importe fijo, comisión fija, posición fija).
+- fixed (adverb) → corregido
 - footer (noun) → pie de página
 - front page (noun) → página de inicio
 - front-end (noun) → portada / vista pública
@@ -179,7 +182,7 @@ Obligatorio. Formato: término inglés (categoría) → traducción — nota. La
 - Full Site Editing (expression) → edición completa del sitio
 - fuzzy (noun) → impreciso/a
 - gallery (noun) → galería
-- gamification (noun) → ludificación — Mejor ludificación: https://www.fundeu.es/recomendacion/ludificacion-mejor-que-gamificacion-como-traduccion-de-gamification-1390/
+- gamification (noun) → ludificación
 - gateway (noun) → pasarela — Se refiere a pasarelas de pago
 - GDPR (noun) → RGPD — Es masculino: «el RGPD» porque se refiere al «Reglamento general de protección de datos»
 - get started (expression) → primeros pasos
@@ -191,7 +194,7 @@ Obligatorio. Formato: término inglés (categoría) → traducción — nota. La
 - header (noun) → cabecera
 - heading (noun) → encabezado
 - headline (noun) → titular
-- hero (noun) → Sección destacada — Se refiere a secciones, imágenes o bloques que ocupan toda la pantalla
+- hero (noun) → sección destacada — Se refiere a secciones, imágenes o bloques que ocupan toda la pantalla
 - hide (verb) → ocultar — No usar «esconder»
 - holder (noun) → titular — Cuando se habla del titular de una tarjeta o cuenta de banco «account holder» «card holder»
 - home (noun) → inicio / página de inicio
@@ -210,7 +213,7 @@ Obligatorio. Formato: término inglés (categoría) → traducción — nota. La
 - in the background (expression) → en segundo plano
 - inline (adjective) → integrado
 - integer (noun) → número entero
-- invalid (noun) → no válido — No utilizar: Inválido (Incorrecto).
+- invalid (adjective) → no válido — No utilizar «inválido»
 - invoice (noun) → factura — También se admite «recibo» según el contexto.
 - is missing (expression) → falta
 - is not writable (expression) → no tiene permisos de escritura
@@ -237,11 +240,13 @@ Obligatorio. Formato: término inglés (categoría) → traducción — nota. La
 - link juice (expression) → zumo de enlaces
 - listing (noun) → anuncio / catálogo / ficha — De forma general usar «anuncio(s)», si es un catálogo de clasificados se puede usar «catálogo» y en casos particulares (ofertas de empleo, etc) usar el adecuado al producto: «oferta», «inmueble», etc
 - locale (noun) → configuración regional
+- location (noun) → ubicación
 - log (noun) → registro
 - log in (verb) → acceder
 - log out (verb) → salir
 - logged in (noun) → conectado
 - logged out (noun) → desconectado
+- login (noun) → acceso — No utilizar «inicio de sesión».
 - login (verb) → acceder / acceso — Usar «Acceder» cuando sea 1) una etiqueta de un botón, cuando se haga la acción de acceder al pulsarlo. 2) se refiera en un texto a la acción de acceder. No utilizar: Iniciar Sesión (Incorrecto). Entrar (Incorrecto). Identificarse (Incorrecto)
 - mailer (noun) → servicio de envío
 - malicious (noun) → malintencionado
@@ -254,10 +259,10 @@ Obligatorio. Formato: término inglés (categoría) → traducción — nota. La
 - masonry (adjective) → mosaico — Los diseños masonry son aquellos que simulan un muro de ladrillos que encajan unos sobre otros.
 - media (noun) → medios — También *media item* / *media file* = «archivo de medios», no «archivo multimedia».
 - membership (noun) → membresía
-- merchant (noun) → vendedor — Hay varias acepciones aceptables según la RAE pero la de uso más común y natural es 'vendedor'
+- merchant (noun) → vendedor — En nombres de producto (Merchant Center, Merchant API) no se traduce.
 - meta box (expression) → caja meta
-- meta description (expression) → meta descripción — Dos palabras: «Meta descripción» como etiqueta, «meta descripción» en mitad de frase.
-- meta title (expression) → meta título — Dos palabras: «Meta título» como etiqueta, «meta título» en mitad de frase.
+- meta description (expression) → meta description — Se refiere a una etiqueta meta específica para SEO, denominada así, no sustituye a la descripción o el extracto, aunque puedan coincidir. No traducir.
+- meta title (expression) → meta title — Se refiere a una etiqueta meta específica para SEO, denominada así, no sustituye al título. No traducir.
 - metabox (noun) → caja meta
 - minification (noun) → minimización — No usar «minimificación» o similares
 - minify (noun) → minimizar — No usar «minificar» o similares
@@ -276,14 +281,14 @@ Obligatorio. Formato: término inglés (categoría) → traducción — nota. La
 - notification (noun) → aviso — No usar «notificación»
 - notify (verb) → avisar — No usar «notificar»
 - object (noun) → objeto
-- OK (expression) → Aceptar
+- OK (expression) → aceptar — En acciones, «aceptar». Como estado de una comprobación, «correcto».
 - on hover (expression) → al pasar el cursor
 - onboarding (noun) → puesta en marcha — Proceso de bienvenida para ajustes iniciales de algunos plugins, como WooCommerce
-- only (adjective) → solo — RAE: https://www.rae.es/espanol-al-dia/el-adverbio-solo-y-los-pronombres-demostrativos-sin-tilde
-- only (adverb) → solo / solamente — RAE: https://www.rae.es/espanol-al-dia/el-adverbio-solo-y-los-pronombres-demostrativos-sin-tilde
+- only (adjective) → solo
+- only (adverb) → solo / solamente
 - Oops (expression) → ¡Vaya! — Exclamación
-- Oops (noun) → Vaya
-- options (noun) → opciones — No utilizar: Ajustes (Incorrecto)
+- option (noun) → opción — No utilizar «ajuste»
+- options (noun) → opciones — No utilizar «ajustes»
 - order (noun) → pedido / orden — En una tienda online, como nombre se refiere al «pedido», pero en ocasiones también al orden de elementos. Según contexto.
 - order (verb) → pedir / encargar / realizar pedido / ordenar — Usar «ordenar» solo para referirse al orden de elementos. Si es en una tienda siempre se refiere a algo relacionado con pedidos
 - packing slip (expression) → albarán
@@ -309,16 +314,16 @@ Obligatorio. Formato: término inglés (categoría) → traducción — nota. La
 - plugins (noun) → plugins — no se traduce
 - pop-up (noun) → mensaje / ventana emergente
 - popup (noun) → mensaje / ventana emergente
-- portfolio (noun) → porfolio — https://www.fundeu.es/consulta/portfolio-863/
+- portfolio (noun) → porfolio — no usar portfolio ni portafolio
 - POS (noun) → TPV — Por «Terminal Punto de Venta» (del inglés «Point Of Sale»)
 - post (noun) → entrada
-- post type (noun) → tipo de contenido — Hay varios tipos de contenido (entradas, páginas, etc) Decidido por votación popular aquí: https://twitter.com/wp_es/status/684352383267270656
+- post type (noun) → tipo de contenido
 - post types (expression) → tipos de contenido
 - posts (noun) → entradas
 - powered by (expression) → funciona con
 - powerful (noun) → potente — No usar «poderoso»
 - preloader (noun) → indicador de carga
-- preset (noun) → preajuste
+- preset (noun) → preajuste — para importes o valores, «predefinido».
 - preview (noun) → vista previa
 - preview (verb) → previsualizar
 - previous (noun) → anterior
@@ -330,7 +335,7 @@ Obligatorio. Formato: término inglés (categoría) → traducción — nota. La
 - Publicize (noun) → Divulgar — El módulo de Jetpack
 - push notifications (expression) → avisos instantáneos — Se refiere a los avisos emergentes de aplicaciones móviles principalmente
 - query (noun) → consulta
-- QuickPress (noun) → ublicación rápida
+- QuickPress (noun) → publicación rápida
 - quiz (noun) → cuestionario — No usar examen
 - quotation (noun) → presupuesto
 - quote (noun) → cita / presupuesto — Según contexto, en temas de comercio se refiere a pedir un presupuesto
@@ -344,7 +349,7 @@ Obligatorio. Formato: término inglés (categoría) → traducción — nota. La
 - refactor (verb) → reprogramar / rediseñar — Según el contexto (programación/diseño) usar una traducción u otra.
 - refund (noun) → reembolso
 - refund (verb) → reembolsar
-- release (noun) → versión — No confudir con Released --> Lanzamiento
+- release (noun) → versión — No confundir con released, «lanzamiento».
 - removal (expression) → eliminación
 - remove (verb) → quitar / eliminar — Casi siempre usar «quitar». Usar «eliminar» cuando es un borrado físico (usuarios, cookies, plugins, etc)
 - render (verb) → procesar / mostrar — Usar según el contexto. En programación usar «procesar», cuando se refiere a mostrar elementos en una página usar «mostrar»
@@ -356,8 +361,7 @@ Obligatorio. Formato: término inglés (categoría) → traducción — nota. La
 - responsive (noun) → adaptable
 - retrieve (verb) → recuperar
 - review (noun) → reseña / valoración — Depende del contexto se usa reseña (foros) o valoración (directorio de plugins y temas)
-- role (noun) → perfil — NO usar «rol». Es el nombre de WordPress; los roles de un servicio externo usan el nombre de su interfaz en español («rol: Lector» en Google Analytics).
-- roles (noun) → perfiles
+- role (noun) → rol
 - rollback (noun) → retroceso
 - rollback (verb) → retroceder
 - RSS Feed (noun) → feed RSS
@@ -366,7 +370,7 @@ Obligatorio. Formato: término inglés (categoría) → traducción — nota. La
 - salary (noun) → sueldo
 - sale (noun) → oferta
 - sandbox (noun) → entorno de pruebas
-- save (verb) → guardar o ahorrar, según contexto — No utilizar: Salvar (incorrecto)
+- save (verb) → guardar o ahorrar, según contexto — No utilizar «salvar» (incorrecto)
 - scan (noun) → exploración
 - scan (verb) → explorar
 - schema (noun) → schema — Referido a metadatos estructurados, no se traduce
@@ -378,8 +382,8 @@ Obligatorio. Formato: término inglés (categoría) → traducción — nota. La
 - sender (noun) → remitente — Se refiere al que envía un correo electrónico
 - set (noun) → conjunto
 - set (verb) → establecer
-- setting (noun) → ajuste
-- settings (noun) → ajustes — No utilizar: Opciones (Incorrecto)
+- setting (noun) → ajuste — no utilizar «opción>
+- settings (noun) → ajustes — no utilizar «opciones>
 - ship (verb) → enviar
 - shipping (noun) → envío
 - shortcode (noun) → shortcode — No se traduce
@@ -420,7 +424,7 @@ Obligatorio. Formato: término inglés (categoría) → traducción — nota. La
 - successfully (adverb) → correctamente
 - suite (noun) → solución completa — Por ejemplo: «Office apps suite» como «Solución completa de aplicaciones de oficina»
 - support (verb) → es compatible con / dar soporte — Si se refiere a compatibilidad entre versiones/software se traduce como «compatible con» si se refiere a dar ayuda en foros se traduce como «dar soporte»
-- supported (noun) → compatible — Cuando no habla de compatibilidad (p. ej., *supported conflict*, un conflicto que el plugin sabe resolver), se traduce por el sentido.
+- supported (adjective) → compatible — «compatible» o «que recibe soporte», nunca «soportado».
 - swag (noun) → regalos
 - tab (noun) → pestaña
 - tag (noun) → etiqueta
@@ -440,7 +444,7 @@ Obligatorio. Formato: término inglés (categoría) → traducción — nota. La
 - tools (noun) → herramientas — Nombre de menú principal de WordPress
 - tooltip (noun) → información emergente
 - topic (noun) → debate — En el contexto de foros y otros, usar «debate». En otros ámbitos puede traducirse por «tema»
-- tour (noun) → recorrido, gira, viaje — No usar «tour». Ref: https://www.rae.es/dpd/tour
+- tour (noun) → recorrido, gira, viaje — No usar «tour»
 - trackback (noun) → trackback — No se traduce
 - tracking (noun) → seguimiento
 - transient (noun) → dato transitorio
@@ -469,14 +473,16 @@ Obligatorio. Formato: término inglés (categoría) → traducción — nota. La
 - URL (noun) → URL — No se traduce
 - username (noun) → nombre de usuario
 - variation (noun) → variación — En el contexto de WooCommerce, no usar «variante»
-- vendor (noun) → vendedor
+- vendor (noun) → vendedor / proveedor — En tiendas, siempre «vendedor». En otros contextos puede ser «proveedor».
 - viewport (noun) → área visible — Traducir si es interfaz para el usuario final, no traducir si la interfaz es para programadores
 - walker (noun) → walker — No se traduce
 - wallet (noun) → monedero / billetera / cartera virtual — https://www.fundeu.es/recomendacion/monedero-digital-alternativa-a-wallet/
 - warning (noun) → advertencia
 - website (noun) → sitio web — También son aceptables «web» y «sitio», según el contexto https://www.fundeu.es/consulta/sitio-web-2029/
 - Welcome (noun) → Te damos la bienvenida — Para que encaje el saludo para cualquier persona
-- whitelist (noun) → lista blanca — Como verbo (to whitelist) es «añadir a los admitidos»; whitelisted = «admitido».
+- white list (noun) → lista blanca
+- whitelist (verb) → añadir a los admitidos
+- whitelisted (adjective) → admitido
 - widget (noun) → widget — No se traduce
 - wizard (noun) → asistente
 - worth (adverb) → valor
@@ -486,5 +492,5 @@ Obligatorio. Formato: término inglés (categoría) → traducción — nota. La
 - yearly archive (noun) → archivo anual
 - zoom (expression) → ampliar / acercar — Fundeu recomienda usar en español la adaptación «zum», según aconsejan las Academias de la Lengua, pero su uso no está muy extendido. https://www.fundeu.es/recomendacion/zum/
 - zoom (noun) → ampliación — Como sustantivo («nivel de ampliación»).
-- zoom in (noun) → ampliar / acercar
-- zoom out (expression) → reducir / alejar
+- zoom in (verb) → ampliar / acercar
+- zoom out (verb) → reducir / alejar
