@@ -38,7 +38,7 @@ Estados: **pendiente** (sin proponer) · **propuesta** (enviada al equipo) · **
 | *troubleshooting* | «diagnosticar» (verbo) | Corregir al sustantivo: «diagnóstico» | Revisión del CSV | publicada |
 | *default* | «por defecto» (sustantivo), sin nota | Añadir la nota «No usar "predeterminado"» y la entrada como adjetivo, con la misma nota. En `glossary-overrides.csv` | Rondas 21, 22, 25 y 27 (readmes: «predeterminado» sin corregir) | publicada |
 | *invoice* | «factura», sin nota | Añadir nota: también se admite «recibo» según el contexto. En `glossary-overrides.csv` | Ronda 31 (Gym Class, 2 cadenas) | publicada |
-| A debatir (sin decisión) | *release* como paquete (el resto ya está publicado o decidido como está: FAQ, OK, login, vendor, merchant, fee, designation, fixed, preset; *sign out* = «salir», *feed* = «feed», *upsell* = «venta dirigida») | Ver el documento de propuestas | Rondas 12 a 21 | pendiente |
+| A debatir (sin decisión) | Todo publicado o decidido como está: FAQ, OK, login, vendor, merchant, fee, designation, fixed, preset; *sign out* = «salir», *feed* = «feed», *upsell* = «venta dirigida»; *release* = «versión» (el paquete ya tiene su cadena: «Paquetes de la versión») | Ver el documento de propuestas | Rondas 12 a 21 | descartada |
 
 ## Guía de traductores
 
