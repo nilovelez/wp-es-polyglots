@@ -122,7 +122,13 @@ El registro de cambios (*changelog*) es la lista de novedades y correcciones de 
 - No modifiques `msgid`, `msgid_plural`, `msgctxt`, comentarios (`#.`, `#:`, `#,`) ni la cabecera, salvo los campos de traducción.
 - **Placeholders:** conserva todos, sin alterarlos: `%s`, `%d`, `%1$s`, `%2$d`, `{name}`, `%%`. En los numerados puedes cambiar el orden en la frase, pero no el número.
 - **Código:** no se traducen los shortcodes, los hooks, las funciones, las clases, las variables ni los nombres de archivo: `[embed]`, `wp_head`, `get_option()`, `$post_id`, `wp-config.php`.
-- **HTML:** conserva etiquetas y atributos. Traduce solo el texto visible y los atributos legibles (`title`, `alt`) si procede. No traduzcas URL salvo que exista una versión localizada oficial.
+- **HTML:** conserva etiquetas y atributos. Traduce solo el texto visible y los atributos legibles (`title`, `alt`) si procede.
+- **URL:** se copian tal cual, salvo en estos casos, en los que se sustituyen por la versión en español:
+  - **Páginas oficiales de WordPress.org:** se usa su equivalente en español. `wordpress.org/plugins/…` → `es.wordpress.org/plugins/…`, `wordpress.org/themes/…` → `es.wordpress.org/themes/…`.
+  - **Contenido traducido:** si la página enlazada existe traducida al español en otra URL (documentación, artículos de ayuda), se usa la URL de la versión traducida.
+  - **Vídeos localizados:** si el vídeo tiene versión en español (por ejemplo, en YouTube), se usa la URL de ese vídeo.
+
+  Fuera de estos casos, la URL se deja igual que en el original.
 - **Nombres de etiquetas y atributos HTML** (*viewport*, *canonical*, *hreflang*, *og:url*): no se traducen cuando nombran la etiqueta: «la etiqueta viewport». La traducción del glosario («área visible») es para la interfaz.
 - **Entidades y escapes:** conserva `&amp;`, `&nbsp;`, `\n`, `\"`, etc.
 - **Espacios y saltos de línea** al inicio o al final: igual que en el original.
