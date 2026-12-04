@@ -90,15 +90,17 @@ def cmd_lint(args):
         desc = norm(row.get('description', ''))
         if not en or not es or len(en) < 3:
             continue
-        m = merged.setdefault(en.lower(), {'en': en, 'es': [], 'opts': [], 'keep': False, 'notes': []})
+        m = merged.setdefault(en.lower(), {'en': en, 'es': [], 'opts': [], 'keep': False, 'en_ok': False, 'notes': []})
         m['keep'] |= 'no se traduce' in desc or norm(en) == norm(es)
+        # A note that accepts the English form («Se aceptan «tique» y «ticket»») allows leaving it in English.
+        m['en_ok'] |= bool(re.search(r'acept|admit', desc)) and '«' + norm(en) + '»' in desc
         if es not in m['es']:
             m['es'].append(es)
         note = ' '.join(row.get('description', '').split())
         if note and note not in m['notes']:
             m['notes'].append(note)
         m['opts'] += [o.strip() for o in re.split(r'\s*/\s*', es) if o.strip()]
-    rows = [(m['en'], ' | '.join(m['es']), m['opts'], m['keep'],
+    rows = [(m['en'], ' | '.join(m['es']), m['opts'], m['keep'], m['en_ok'],
              (' [nota: ' + ' / '.join(m['notes']) + ']') if m['notes'] else '') for m in merged.values()]
     code = re.compile(r'<code>.*?</code>|https?://\S+', re.S)
     for e in entries:
@@ -109,7 +111,7 @@ def cmd_lint(args):
         s_plain, t_plain = TAG.sub(' ', code.sub(' ', src)), TAG.sub(' ', code.sub(' ', tr))
         s_low, t_norm = s_plain.lower(), norm(t_plain)
         hints = []
-        for en, es, opts, keep, note in rows:
+        for en, es, opts, keep, en_ok, note in rows:
             rx = r'(?<![\w-])' + re.escape(en.lower()) + r'(?:s|es|ed|d|ing)?(?![\w-])'
             # A match that is itself another glossary term (fee + d = feed) is that term, not this one.
             if not any(m.group(0) not in merged or m.group(0) == en.lower() for m in re.finditer(rx, s_low)):
@@ -119,7 +121,8 @@ def cmd_lint(args):
                     hints.append(f'glossary: {en} is not translated ({es}){note}')
                 continue
             if re.search(rx, t_plain.lower()):
-                hints.append(f'glossary term left in English: {en} → {es}{note}')
+                if not en_ok:
+                    hints.append(f'glossary term left in English: {en} → {es}{note}')
             elif not any(stem_in(o, t_norm) for o in opts):
                 hints.append(f'glossary: {en} → {es}?{note}')
         # Capitalized words mid-sentence that are not in the source (Title Case).
