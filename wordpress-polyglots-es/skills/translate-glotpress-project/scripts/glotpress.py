@@ -4,7 +4,8 @@ translate and review skills. It never uploads or approves anything.
 
 Commands:
   prepare <project URL> [--translate] [--window N] [--force]
-      Download the waiting strings (or, with --translate, the untranslated ones)
+      Download the waiting strings (the fuzzy ones if the URL filters by
+      status=fuzzy; with --translate, the untranslated ones)
       into <name>.po in the current folder. Review: run the precheck and STOP if
       the batch looks like one to reject whole (--force goes on anyway). Over
       MAX_PART strings, or if it does not fit in one session, split it into
@@ -14,7 +15,8 @@ Commands:
       Join the files the skill gave for each <name>-partK.po into one
       <name>-corrected.po (or <name>-es_ES.po) and check it with msgfmt.
   fetch <project url> [folder] [--untranslated]
-      Download the waiting (or untranslated) strings into <folder>/original.po.
+      Download the waiting (fuzzy if the URL says so, or untranslated) strings
+      into <folder>/original.po.
   precheck <file.po> [--window N]
       Cheap numbers before a review: lint hints by kind, strings identical to
       the source, form of address, glossary alternatives pasted whole, Latin
@@ -146,12 +148,19 @@ def cmd_lint(args):
             print(f'#{e["n"]}: ' + ' | '.join(hints))
 
 
+def url_status(url):
+    """Status a review URL asks for: 'fuzzy' if it filters by status=fuzzy, else 'waiting'."""
+    import urllib.parse
+    q = urllib.parse.parse_qs(urllib.parse.urlsplit(url).query)
+    return 'fuzzy' if q.get('filters[status]') == ['fuzzy'] else 'waiting'
+
+
 def cmd_fetch(args):
     """Download strings of a translate.wordpress.org project (no login needed)."""
     import urllib.parse
     import urllib.request
-    status = 'untranslated' if '--untranslated' in args else 'waiting'
     pos = [a for a in args if not a.startswith('--')]
+    status = 'untranslated' if '--untranslated' in args else url_status(pos[0])
     url = pos[0].split('?')[0].rstrip('/') + '/'
     m = re.match(r'https://translate\.wordpress\.org/projects/(.+?)/$', url)
     if not m:
@@ -298,9 +307,9 @@ def _url_name(url):
     return name, path, f'https://translate.wordpress.org/projects/{path}/es/default/import-translations/'
 
 
-def _links(path, translate):
+def _links(path, translate, status='waiting'):
     """The other links of the answer: the user's own waiting strings after the import (where they
-    approve them) and, for a review, the whole waiting batch (where they reject it). The username
+    approve them) and, for a review, the whole batch, waiting or fuzzy (where they reject it). The username
     comes from WPORG_USER; without it the link keeps a placeholder for the agent to fill."""
     base = f'https://translate.wordpress.org/projects/{path}/es/default/'
     user = os.environ.get('WPORG_USER', '').strip() or '<USERNAME>'
@@ -309,7 +318,7 @@ def _links(path, translate):
     if user == '<USERNAME>':
         out.append('Replace <USERNAME> with the user\'s wordpress.org username. If you do not know it, ask once.')
     if not translate:
-        out.append(f'To reject the batch whole: {base}?filters%5Btranslated%5D=yes&filters%5Bstatus%5D=waiting')
+        out.append(f'To reject the batch whole: {base}?filters%5Btranslated%5D=yes&filters%5Bstatus%5D={status}')
     return out
 
 
@@ -322,6 +331,7 @@ def cmd_prepare(args):
     url = [a for i, a in enumerate(args) if not a.startswith('--') and args[i - 1] != '--window'][0]
     name, path, imp = _url_name(url)
     skill = 'translate' if translate else 'review'
+    status = 'untranslated' if translate else url_status(url)
     tmp = tempfile.mkdtemp()
     try:
         _capture(cmd_fetch, [url, tmp] + (['--untranslated'] if translate else []))
@@ -331,7 +341,7 @@ def cmd_prepare(args):
         shutil.rmtree(tmp, ignore_errors=True)
     header, entries = parse(po)
     if not entries:
-        print(f'STOP: no {"untranslated" if translate else "waiting"} strings in {url}. Tell the user and stop.')
+        print(f'STOP: no {status} strings in {url}. Tell the user and stop.')
         return
     if not translate:
         pre = _capture(cmd_precheck, [po, '--window', str(window)])
@@ -341,7 +351,7 @@ def cmd_prepare(args):
         if ('FORMAL REGISTER THROUGHOUT' in pre or 'SEARCH AND REPLACE WITHOUT CARE' in pre or spanish) \
                 and '--force' not in args:
             print(pre)
-            print(_links(path, translate)[-1])
+            print(_links(path, translate, status)[-1])
             print('STOP: these numbers point to a batch to reject whole. Show the user the numbers above and the sample, '
                   'and ask whether to review it or reject it whole. Do nothing else until they answer; if they say '
                   f'review it, run: {_py()} {os.path.abspath(__file__)} prepare {url} --force')
@@ -355,7 +365,7 @@ def cmd_prepare(args):
             blocks = ([header] if header else []) + [write_entry(e) for e in entries if a <= e['n'] <= b]
             open(f, 'w', encoding='utf-8').write('\n\n'.join(blocks) + '\n')
             files.append(f)
-    print(f'{len(entries)} strings to {skill} in {len(files)} file(s).')
+    print(f'{len(entries)} {status} strings to {skill} in {len(files)} file(s).')
     if len(files) == 1:
         print(f'Now use the {skill} skill of the wordpress-translator-es plugin on: {files[0]}')
     else:
@@ -373,7 +383,7 @@ def cmd_prepare(args):
         print(f'If you cannot start subagents, tell the user, and offer to {skill} one part per new conversation '
               'and then run merge.')
     print(f'When the skill gives the file, add this import URL to your answer: {imp}')
-    for line in _links(path, translate):
+    for line in _links(path, translate, status):
         print(line)
 
 

@@ -1,6 +1,6 @@
 ---
 name: review-glotpress-waiting
-description: Review the translations waiting for approval in a translate.wordpress.org (GlotPress) project for the es_ES locale, end to end - download, check whether the batch deserves a review, review it with the review skill of wordpress-translator-es, and hand back the .po to import. Use it when an es_ES editor (PTE/GTE) gives a translate.wordpress.org URL and asks to review its waiting strings.
+description: Review the translations waiting for approval in a translate.wordpress.org (GlotPress) project for the es_ES locale, end to end - download, check whether the batch deserves a review, review it with the review skill of wordpress-translator-es, and hand back the .po to import. Use it when an es_ES editor (PTE/GTE) gives a translate.wordpress.org URL and asks to review its waiting strings (or its fuzzy ones, when the URL filters by status=fuzzy).
 ---
 
 # Review the waiting strings of a GlotPress project (es_ES)

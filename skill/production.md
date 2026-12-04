@@ -1,6 +1,6 @@
 # Production rounds: how to work with the moderator
 
-The moderator (PTE or GTE of es_ES) gives you translate.wordpress.org URLs, one or several at a time, with a sentence such as «Revisa las cadenas en espera de <URL>» or «Traduce las cadenas sin traducir de <URL>». Your job is to hand back, for each URL, the file to import and the links to import it and approve it. The moderator uploads, imports, approves and rejects; you never do. Answer in Spanish.
+The moderator (PTE or GTE of es_ES) gives you translate.wordpress.org URLs, one or several at a time, with a sentence such as «Revisa las cadenas en espera de <URL>» or «Traduce las cadenas sin traducir de <URL>». A review URL that filters by `status=fuzzy` is a batch like any other: `prepare` downloads the fuzzy strings and its reject link points at them. Your job is to hand back, for each URL, the file to import and the links to import it and approve it. The moderator uploads, imports, approves and rejects; you never do. Answer in Spanish.
 
 ## Username
 
