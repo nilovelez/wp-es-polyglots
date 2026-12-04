@@ -33,7 +33,7 @@ Obligatorio. Formato: término inglés (categoría) → traducción — nota. La
 - backup (noun) → copia de seguridad
 - backup code (noun) → código de respaldo — El código que se usa cuando falla el principal (verificación en dos pasos), no una copia de seguridad: no usar «código de copia de seguridad».
 - bad words (expression) → palabras malsonantes — No usar «malas palabras»
-- badge (noun) → insignia / acreditación / distinción — «Insignia» encaja sobre todo en productos (el cartelito de «en oferta»). Para el globo con un contador junto a un elemento del menú, «distintivo» también vale.
+- badge (noun) → acreditación / insignia / distintivo — «Insignia» encaja sobre todo en productos (el cartelito de «en oferta»). Para el globo con un contador junto a un elemento del menú, «distintivo»
 - banner (noun) → banner — No se traduce
 - BCC (noun) → CCO — No dejar la abreviatura en inglés de Blind Carbon Copy, ponerla en español para Con Copia Oculta
 - benefit (noun) → ventaja
@@ -72,8 +72,8 @@ Obligatorio. Formato: término inglés (categoría) → traducción — nota. La
 - check-in (noun) → registro de asistencia — En plugins de eventos: marcar a un asistente como llegado. «Quitar registro de asistencia», «Filtrar por registro de asistencia».
 - checkbox (noun) → casilla de verificación
 - checkout (noun) → finalizar compra / pago — Cuando se refiere a la página de pagos es «Finalizar compra», sino traducir como pago/s, por ejemplo «El cliente procede al pago»
-- Chinese, Simplified (noun) → chino simplificado — No «chino (China)». Se traduce la variante que dice el original.
-- Chinese, Traditional (noun) → chino tradicional — No «chino (Taiwán)». Se traduce la variante que dice el original.
+- Chinese, Simplified (noun) → chino simplificado — No «chino (China)»
+- Chinese, Traditional (noun) → chino tradicional — No «chino (Taiwán)»
 - clear (verb) → vaciar — Para un filtro, «quitar», para un dibujo, «borrar»
 - click (noun) → clic
 - click (verb) → hacer clic — Se pone «clic» sin K (https://www.fundeu.es/consulta/hacer-clic-1753/)
@@ -122,7 +122,7 @@ Obligatorio. Formato: término inglés (categoría) → traducción — nota. La
 - default (noun) → por defecto — No usar «predeterminado».
 - defaults to (noun) → por defecto es
 - delete (verb) → borrar
-- deprecate (verb) → descarta
+- deprecate (verb) → descartar
 - deprecated (adjective) → obsoleto
 - deselect (noun) → anular selección — No usar «deseleccionar» o similares
 - designation (noun) → designación — «nombramiento» solo cuando se designa a una persona para un cargo.
@@ -140,7 +140,8 @@ Obligatorio. Formato: término inglés (categoría) → traducción — nota. La
 - e-mail (noun) → correo electrónico
 - ebook (noun) → libro electrónico
 - ecommerce (noun) → comercio electrónico
-- email (noun) → correo electrónico — En textos largos (descripciones, párrafos, preguntas frecuentes), siempre «correo electrónico», también en «dirección de correo electrónico». En cadenas cortas de interfaz (botones, etiquetas, menús, títulos breves), «correo» también vale. No utilizar: email, correo e, e-mail, Correo Electrónico (con E mayúscula). email address = dirección de correo electrónico.
+- email (noun) → correo electrónico — En textos largos siempre «correo electrónico», en cadenas cortas de interfaz (botones, etiquetas, menús, títulos breves) se acepta «correo». No utilizar: email, correo e, e-mail, Correo Electrónico (con E mayúscula).
+- email address (noun) → dirección de correo electrónico — En textos largos siempre «dirección correo electrónico», en cadenas cortas de interfaz (botones, etiquetas, menús, títulos breves) se acepta «dirección de correo».
 - embed (verb) → incrustar
 - Embedded (adjective) → Incrustado — Incrustado
 - enable (verb) → activar — Casi siempre es activar, pero a veces tiene sentido de «permitir»
@@ -155,14 +156,13 @@ Obligatorio. Formato: término inglés (categoría) → traducción — nota. La
 - evergreen (noun) → perenne
 - excerpt (noun) → extracto
 - excluding tax (expression) → impuestos no incluidos
-- expanse (verb) → expandir
+- expand (verb) → expandir
 - expiration (noun) → caducidad — Según el contexto se puede usar «vencimiento» pero NO «expiración»
-- expire (expression) → caduca
+- expire (verb) → caduca — No usar «expira»
 - expired (noun) → caducado — No usar «expirado»
-- expires (noun) → caduca — No usar «expira»
 - F jS, Y (expression) → j \d\e F \d\e Y — Formato de fecha al español
 - fancy permalink (noun) → enlace permanente amigable
-- FAQ (noun) → FAQ — No se traduce.
+- FAQ (noun) → FAQ — No se traduce. En textos explicativos también vale «preguntas frecuentes».
 - feature (noun) → función / funcionalidad / característica
 - feature (verb) → destacar
 - featured (noun) → destacado/a
@@ -257,8 +257,9 @@ Obligatorio. Formato: término inglés (categoría) → traducción — nota. La
 - mapping (expression) → asignación — No usar «mapeo»
 - marketplace (noun) → mercado
 - masonry (adjective) → mosaico — Los diseños masonry son aquellos que simulan un muro de ladrillos que encajan unos sobre otros.
-- media (noun) → medios — También *media item* / *media file* = «archivo de medios», no «archivo multimedia».
+- media (noun) → medios
 - media file (noun) → archivo de medios
+- media item (noun) → elemento de medios — No utilizar «archivo multimedia» ni «elemento multimedia».
 - membership (noun) → membresía
 - merchant (noun) → vendedor — En nombres de producto (Merchant Center, Merchant API) no se traduce.
 - meta box (expression) → caja meta
@@ -438,7 +439,8 @@ Obligatorio. Formato: término inglés (categoría) → traducción — nota. La
 - thumbnail (noun) → miniatura
 - ticket (noun) → tique / entrada — Traducir tickets a tiques igualmente (RAE, Fundeu)
 - timer (noun) → temporizador
-- toggle (noun) → conmutador — «Interruptor» también vale para algo que se enciende y se apaga: no es motivo para cambiar una traducción.
+- toggle (noun) → conmutador — «Interruptor» también vale para algo que se enciende y se apaga.
+- toggle (verb) → cambiar / alternar
 - token (noun) → token — (no se traduce)
 - tools (noun) → herramientas — Nombre de menú principal de WordPress
 - tooltip (noun) → información emergente
@@ -450,7 +452,7 @@ Obligatorio. Formato: término inglés (categoría) → traducción — nota. La
 - trash (noun) → papelera — No utilizar «basura»
 - trial (expression) → periodo de prueba
 - troubleshoot (verb) → diagnosticar
-- troubleshooting (verb) → diagnosticar
+- troubleshooting (noun) → diagnóstico
 - tweak (noun) → retoque
 - two-factor (noun) → dos pasos
 - two-factor authentication (expression) → identificación en dos pasos — No utilizar «autenticación de dos factores». La sigla 2FA se deja.
@@ -486,7 +488,8 @@ Obligatorio. Formato: término inglés (categoría) → traducción — nota. La
 - wizard (noun) → asistente
 - worth (adverb) → valor
 - wrapper (noun) → envoltura — Se refiere a la envoltura alrededor de las imágenes que funciona como margen de las mismas
-- writable (expression) → tener permisos de escritura — También son correctas «se puede escribir» y «permite escritura» (no se puede escribir en la carpeta, la carpeta no permite escritura): no cambiarlas. No usar «escribible».
+- writable (expression) → con permisos de escritura — También son correctas «se puede escribir» y «permite escritura» (no se puede escribir en la carpeta, la carpeta no permite escritura). No usar «escribible».
+- writable (expression) → tener permisos de escritura
 - XML-RPC (noun) → XML-RPC — No se traduce
 - yearly archive (noun) → archivo anual
 - zoom (noun) → ampliación

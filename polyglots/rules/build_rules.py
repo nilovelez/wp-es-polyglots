@@ -76,8 +76,6 @@ P = [
       note='Glossary: are you sure - use "¿Seguro que...?" (works for every gender), not "¿Estás seguro/a...?".'),
  dict(find=r'\b[Bb]ienvenidos?\b|^[Bb]ienvenida\b', level='hint', ic=False, when={'source':'welcome'},
       note='Glossary: Welcome - prefer "Te damos la bienvenida" (gender-neutral). A preference, not a hard rule: accept the gendered form if the neutral one sounds forced.'),
- dict(find=r'\b[Rr]ol(es)?\b', level='hint', ic=False,
-      note='Glossary: role - use "perfil/perfiles", never "rol".'),
  dict(find=r'\b[Tt]ours?\b', level='hint', ic=False,
       note='Glossary: tour - use "recorrido", not "tour".'),
  dict(find=r'\b[Mm]ontos?\b', level='hint', ic=False,

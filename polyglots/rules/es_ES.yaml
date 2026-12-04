@@ -194,9 +194,6 @@ patterns:
     level: hint
     when: {source: welcome}
     note: 'Glossary: Welcome - prefer "Te damos la bienvenida" (gender-neutral). A preference, not a hard rule: accept the gendered form if the neutral one sounds forced.'
-  - find: '\b[Rr]ol(es)?\b'
-    level: hint
-    note: 'Glossary: role - use "perfil/perfiles", never "rol".'
   - find: '\b[Tt]ours?\b'
     level: hint
     note: 'Glossary: tour - use "recorrido", not "tour".'

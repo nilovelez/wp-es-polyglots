@@ -32,8 +32,10 @@ backend,"administración / escritorio",noun,
 backlink,retroenlace,noun,
 backorder,reserva,noun,
 backup,"copia de seguridad",noun,
+"backup code","código de respaldo",noun,"El código que se usa cuando falla el principal (verificación en dos pasos), no una copia de seguridad: no usar «código de copia de seguridad»."
 "bad words","palabras malsonantes",expression,"No usar «malas palabras»"
-badge,"acreditación / insignia / distinción",noun,
+badge,"acreditación / insignia / distintivo",noun,"«Insignia» encaja sobre todo en productos (el cartelito de «en oferta»).
+Para el globo con un contador junto a un elemento del menú, «distintivo» "
 banner,banner,noun,"No se traduce"
 BCC,CCO,noun,"No dejar la abreviatura en inglés de Blind Carbon Copy, ponerla en español para Con Copia Oculta"
 benefit,ventaja,noun,
@@ -70,8 +72,11 @@ changeset,"grupo de cambios",noun,
 "Cheatin’ uh?","Haciendo trampas, ¿eh?",expression,
 check,"marcar / comprobar / revisar",verb,"Dependiendo del contexto. Por ejemplo: marcar una casilla / comprobar un ajuste"
 check,cheque,noun,"En comercio, como medio de pago."
+check-in,"registro de asistencia",noun,"En plugins de eventos: marcar a un asistente como llegado. «Quitar registro de asistencia», «Filtrar por registro de asistencia»."
 checkbox,"casilla de verificación",noun,
 checkout,"finalizar compra / pago",noun,"Cuando se refiere a la página de pagos es «Finalizar compra», sino traducir como pago/s, por ejemplo «El cliente procede al pago»"
+"Chinese, Simplified","chino simplificado",noun,"No «chino (China)»"
+"Chinese, Traditional","chino tradicional",noun,"No «chino (Taiwán)»"
 clear,vaciar,verb,"Para un filtro, «quitar», para un dibujo, «borrar»"
 click,clic,noun,
 click,"hacer clic",verb,"Se pone «clic» sin K (https://www.fundeu.es/consulta/hacer-clic-1753/)"
@@ -117,10 +122,11 @@ Customizer,Personalizador,noun,
 dashboard,escritorio,noun,"No utilizar «tablero» o «panel de control». El de un servicio externo se traduce preferentemente como «panel»."
 debug,depurar,verb,
 debug,depuración,noun,
-default,"por defecto",noun,
+default,"por defecto",adjective,"No usar «predeterminado»."
+default,"por defecto",noun,"No usar «predeterminado»."
 "defaults to","por defecto es",noun,
 delete,borrar,verb,
-deprecate,descarta,verb,
+deprecate,descartar,verb,
 deprecated,obsoleto,adjective,
 deselect,"anular selección",noun,"No usar «deseleccionar» o similares"
 designation,designación,noun,"«nombramiento» solo cuando se designa a una persona para un cargo."
@@ -139,13 +145,8 @@ https://www.fundeu.es/recomendacion/e-learning/"
 e-mail,"correo electrónico",noun,
 ebook,"libro electrónico",noun,
 ecommerce,"comercio electrónico",noun,
-email,"correo electrónico",noun,"No utilizar:
-email (Incorrecto).
-correo e (Incorrecto).
-e-mail (Incorrecto).
-Correo Electrónico (con E mayúscula) (Incorrecto)
-
-email address = dirección de correo electrónico (Correcto)"
+email,"correo electrónico",noun,"En textos largos siempre «correo electrónico», en cadenas cortas de interfaz (botones, etiquetas, menús, títulos breves) se acepta «correo». No utilizar: email, correo e, e-mail, Correo Electrónico (con E mayúscula)."
+"email address","dirección de correo electrónico",noun,"En textos largos siempre «dirección correo electrónico», en cadenas cortas de interfaz (botones, etiquetas, menús, títulos breves) se acepta «dirección de correo». "
 embed,incrustar,verb,
 Embedded,Incrustado,adjective,Incrustado
 enable,activar,verb,"Casi siempre es activar, pero a veces tiene sentido de «permitir»"
@@ -160,14 +161,13 @@ entry,"entrada / registro",noun,"Si se refiere a un dato almacenado es mejor usa
 evergreen,perenne,noun,
 excerpt,extracto,noun,
 "excluding tax","impuestos no incluidos",expression,
-expanse,expandir,verb,
+expand,expandir,verb,
 expiration,caducidad,noun,"Según el contexto se puede usar «vencimiento» pero NO «expiración»"
-expire,caduca,expression,
+expire,caduca,verb,"No usar «expira»"
 expired,caducado,noun,"No usar «expirado»"
-expires,caduca,noun,"No usar «expira»"
 "F jS, Y","j \d\e F \d\e Y",expression,"Formato de fecha al español"
 "fancy permalink","enlace permanente amigable",noun,
-FAQ,FAQ,noun,"No se traduce."
+FAQ,FAQ,noun,"No se traduce. En textos explicativos también vale «preguntas frecuentes»."
 feature,"función / funcionalidad / característica",noun,
 feature,destacar,verb,
 featured,destacado/a,noun,
@@ -220,7 +220,7 @@ Howdy,Hola,noun,
 inline,integrado,adjective,
 integer,"número entero",noun,
 invalid,"no válido",adjective,"No utilizar «inválido»"
-invoice,factura,noun,
+invoice,factura,noun,"También se admite «recibo» según el contexto."
 "is missing",falta,expression,
 "is not writable","no tiene permisos de escritura",expression,
 "is writable","tiene permisos de escritura",expression,
@@ -272,6 +272,7 @@ marketplace,mercado,noun,
 masonry,mosaico,adjective,"Los diseños masonry son aquellos que simulan un muro de ladrillos que encajan unos sobre otros."
 media,medios,noun,
 "media file","archivo de medios",noun,
+"media item","elemento de medios",noun,"No utilizar «archivo multimedia» ni «elemento multimedia»."
 membership,membresía,noun,
 merchant,vendedor,noun,"En nombres de producto (Merchant Center, Merchant API) no se traduce."
 "meta box","caja meta",expression,
@@ -311,6 +312,7 @@ order,"pedir / encargar / realizar pedido / ordenar",verb,"Usar «ordenar» solo
 padding,relleno,noun,"Término de CSS"
 page,página,noun,
 parallax,paralaje,noun,
+passkey,"llave de acceso",noun,
 path,ruta,noun,
 pattern,patrón,noun,
 "payment gateway","pasarela de pago",expression,
@@ -381,6 +383,7 @@ role,rol,noun,
 rollback,retroceso,noun,
 rollback,retroceder,verb,
 "RSS Feed","feed RSS",noun,
+RSVP,"confirmación de asistencia",noun,"En plugins de eventos: la respuesta de un asistente y el formulario o la pestaña para darla. Verbo: «confirmar asistencia». No dejar «RSVP»."
 "safe mode","modo seguro",noun,
 salary,sueldo,noun,
 sale,oferta,noun,
@@ -454,7 +457,7 @@ theme,tema,noun,"No utilizar: plantilla (Incorrecto)"
 thumbnail,miniatura,noun,
 ticket,"tique / entrada",noun,"Traducir tickets a tiques igualmente (RAE, Fundeu)"
 timer,temporizador,noun,
-toggle,conmutador,noun,
+toggle,conmutador,noun,"«Interruptor» también vale para algo que se enciende y se apaga."
 toggle,"cambiar / alternar",verb,
 token,token,noun,"(no se traduce)"
 tools,herramientas,noun,"Nombre de menú principal de WordPress"
@@ -467,7 +470,7 @@ transient,"dato transitorio",noun,
 trash,papelera,noun,"No utilizar «basura»"
 trial,"periodo de prueba",expression,
 troubleshoot,diagnosticar,verb,
-troubleshooting,diagnosticar,verb,
+troubleshooting,diagnóstico,noun,
 tweak,retoque,noun,
 two-factor,"dos pasos",noun,
 "two-factor authentication","identificación en dos pasos",expression,"No utilizar «autenticación de dos factores». La sigla 2FA se deja."
@@ -504,6 +507,7 @@ widget,widget,noun,"No se traduce"
 wizard,asistente,noun,
 worth,valor,adverb,
 wrapper,envoltura,noun,"Se refiere a la envoltura alrededor de las imágenes que funciona como margen de las mismas"
+writable,"con permisos de escritura",expression,"También son correctas «se puede escribir» y «permite escritura» (no se puede escribir en la carpeta, la carpeta no permite escritura). No usar «escribible»."
 writable,"tener permisos de escritura",expression,
 XML-RPC,XML-RPC,noun,"No se traduce"
 "yearly archive","archivo anual",noun,
