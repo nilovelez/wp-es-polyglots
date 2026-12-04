@@ -6,6 +6,7 @@ Obligatorio. Formato: término inglés (categoría) → traducción — nota. La
 - about (adverb) → acerca de — Preferimos «Acerca de» antes que «Sobre», pero dependerá del contexto. «Acerca del tema Baskerville» «Sobre el autor»
 - above the fold (expression) → antes de desplazarse
 - account (noun) → cuenta
+- action hook (noun) → gancho de acción
 - activate (verb) → activar
 - activated (adjective) → activado — «Una vez que haya sido activado»
 - active (adjective) → activo — «Mostrar plugins activos»
@@ -164,14 +165,15 @@ Obligatorio. Formato: término inglés (categoría) → traducción — nota. La
 - F jS, Y (expression) → j \d\e F \d\e Y — Formato de fecha al español
 - fancy permalink (noun) → enlace permanente amigable
 - FAQ (noun) → FAQ — No se traduce. En textos explicativos también vale «preguntas frecuentes».
-- feature (noun) → función / funcionalidad / característica
+- feature (noun) → funcionalidad / función / característica
 - feature (verb) → destacar
-- featured (noun) → destacado/a
+- featured (noun) → destacado
 - fee (noun) → cuota / comisión — En WooCommerce, «cuota». Lo que cobra una pasarela de pago, «comisión».
 - feed (noun) → feed — No se traduce. Se refiere al feed RSS.
 - feedback (noun) → respuesta / comentario / opinión
 - feel free (expression) → no dudes — No traducir literal como «siéntete libre»
 - file (noun) → archivo
+- filter hook (noun) → gancho de filtro
 - firewall (noun) → cortafuegos
 - fix (noun) → corrección
 - fixed (adjective) → fijo — Un valor que no cambia (importe fijo, comisión fija, posición fija).
@@ -200,8 +202,8 @@ Obligatorio. Formato: término inglés (categoría) → traducción — nota. La
 - holder (noun) → titular — Cuando se habla del titular de una tarjeta o cuenta de banco «account holder» «card holder»
 - home (noun) → inicio / página de inicio
 - homepage (noun) → página de inicio
-- honeypot (noun) → señuelo — Se refiere al señuelo para spammers
-- hook (noun) → gancho — Action hook -> gancho de acción Filter hook -> gancho de filtro
+- honeypot (noun) → honeypot — Se refiere al señuelo para spammers. En textos largos se admite «señuelo antispam»
+- hook (noun) → gancho
 - hoster (noun) → proveedor — El proveedor de servicios de alojamiento web.
 - hosting (noun) → alojamiento — El servicio de alojamiento web.
 - hostname (noun) → hostname — No se traduce
@@ -272,7 +274,7 @@ Obligatorio. Formato: término inglés (categoría) → traducción — nota. La
 - modal (noun) → emergente
 - monitor (verb) → supervisar / seguir / vigilar — No usar «monitorear» o similares
 - monitoring (noun) → seguimiento / vigilancia / supervisión — No usar «monitorización» o similares
-- monto (noun) → importe — Nadie usa en España la palabra 'monto', usa en su lugar 'importe'
+- monto (noun) → importe — Nadie usa en España la palabra «monto», usa en su lugar «importe»
 - multisite (noun) → multisitio
 - N/A (abbreviation) → N/D — https://x.com/RAEinforma/status/1114146214038188032
 - next (noun) → siguiente — Si es comienzo de frase traducir como «A continuación»
@@ -317,7 +319,7 @@ Obligatorio. Formato: término inglés (categoría) → traducción — nota. La
 - plugins (noun) → plugins — no se traduce
 - pop-up (noun) → mensaje / ventana emergente
 - popup (noun) → mensaje / ventana emergente
-- portfolio (noun) → porfolio — no usar portfolio ni portafolio
+- portfolio (noun) → porfolio — no usar «portfolio» ni «portafolio»
 - POS (noun) → TPV — Por «Terminal Punto de Venta» (del inglés «Point Of Sale»)
 - post (noun) → entrada
 - post type (noun) → tipo de contenido
@@ -363,7 +365,7 @@ Obligatorio. Formato: término inglés (categoría) → traducción — nota. La
 - resource (noun) → recurso
 - responsive (noun) → adaptable
 - retrieve (verb) → recuperar
-- review (noun) → reseña / valoración — Depende del contexto se usa reseña (foros) o valoración (directorio de plugins y temas)
+- review (noun) → reseña / valoración
 - role (noun) → rol
 - rollback (noun) → retroceso
 - rollback (verb) → retroceder
@@ -397,7 +399,7 @@ Obligatorio. Formato: término inglés (categoría) → traducción — nota. La
 - site identity (noun) → identidad del sitio — Sección del Personalizador
 - sitemap (noun) → mapa del sitio
 - skin (noun) → estilo
-- skip (verb) → omitir
+- skip (verb) → omitir / saltar
 - skipped (noun) → omitido
 - slide (noun) → diapositiva — Cada elemento de un carrusel (slider)
 - slide (verb) → deslizar — No confundir con el nombre «slide»: diapositiva
@@ -421,6 +423,7 @@ Obligatorio. Formato: término inglés (categoría) → traducción — nota. La
 - streaming (noun) → transmisión
 - string (noun) → cadena
 - stylesheet (noun) → hoja de estilos
+- submission (noun) → envío
 - subscriber (noun) → suscriptor
 - successful (noun) → correcto
 - successfully (adverb) → correctamente
@@ -464,11 +467,11 @@ Obligatorio. Formato: término inglés (categoría) → traducción — nota. La
 - update (verb) → actualizar
 - updated (noun) → actualizado
 - upgrade (noun) → actualización
-- upgrade (verb) → actualizar — «actualizar» si es a una nueva versión, «mejorar» si es a un plan superior
-- upload (noun) → subida — No utilizar: carga (incorrecto)
-- upload (verb) → subir — No utilizar: cargar (incorrecto)
+- upgrade (verb) → mejorar / actualizar — «actualizar» si es a una nueva versión, «mejorar» si es a un plan superior
+- upload (noun) → subida — No utilizar «carga»
+- upload (verb) → subir — No utilizar «cargar»
 - uploaded (adverb) → subido
-- upsell (expression) → venta dirigida
+- upsell (noun) → venta dirigida
 - upsells (expression) → ventas dirigidas
 - uptime (noun) → tiempo de actividad — Se refiere al tiempo de actividad de un sitio, asociado normalmente a características de los servidores
 - URI (noun) → URI — No se traduce

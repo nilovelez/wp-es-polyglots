@@ -5,6 +5,7 @@ about,acerca de,adverb,"Preferimos «Acerca de» antes que «Sobre», pero depen
 «Sobre el autor»"
 above the fold,antes de desplazarse,expression,
 account,cuenta,noun,
+action hook,gancho de acción,noun,
 activate,activar,verb,
 activated,activado,adjective,«Una vez que haya sido activado»
 active,activo,adjective,«Mostrar plugins activos»
@@ -169,14 +170,15 @@ expires,caduca,verb,No usar «expira»
 "F jS, Y",j \d\e F \d\e Y,expression,Formato de fecha al español
 fancy permalink,enlace permanente amigable,noun,
 FAQ,FAQ,noun,No se traduce. En textos explicativos también vale «preguntas frecuentes».
-feature,función / funcionalidad / característica,noun,
+feature,funcionalidad / función / característica,noun,
 feature,destacar,verb,
-featured,destacado/a,noun,
+featured,destacado,noun,
 fee,cuota / comisión,noun,"En WooCommerce, «cuota». Lo que cobra una pasarela de pago, «comisión»."
 feed,feed,noun,No se traduce. Se refiere al feed RSS.
 feedback,respuesta / comentario / opinión,noun,
 feel free,no dudes,expression,No traducir literal como «siéntete libre»
 file,archivo,noun,
+filter hook,gancho de filtro,noun,
 firewall,cortafuegos,noun,
 fix,corrección,noun,
 fixed,fijo,adjective,"Un valor que no cambia (importe fijo, comisión fija, posición fija)."
@@ -205,9 +207,8 @@ hide,ocultar,verb,No usar «esconder»
 holder,titular,noun,Cuando se habla del titular de una tarjeta o cuenta de banco «account holder» «card holder»
 home,inicio / página de inicio,noun,
 homepage,página de inicio,noun,
-honeypot,señuelo,noun,Se refiere al señuelo para spammers 
-hook,gancho,noun,"Action hook -> gancho de acción
-Filter hook -> gancho de filtro"
+honeypot,honeypot,noun,Se refiere al señuelo para spammers. En textos largos se admite «señuelo antispam»
+hook,gancho,noun,
 hoster,proveedor,noun,El proveedor de servicios de alojamiento web.
 hosting,alojamiento,noun,El servicio de alojamiento web.
 hostname,hostname,noun,No se traduce
@@ -285,7 +286,7 @@ minify,minimizar,noun,No usar «minificar» o similares
 modal,emergente,noun,
 monitor,supervisar / seguir / vigilar,verb,No usar «monitorear» o similares
 monitoring,seguimiento / vigilancia / supervisión,noun,No usar «monitorización» o similares
-monto,importe,noun,"Nadie usa en España la palabra 'monto', usa en su lugar 'importe'"
+monto,importe,noun,"Nadie usa en España la palabra «monto», usa en su lugar «importe»"
 multisite,multisitio,noun,
 N/A,N/D,abbreviation,https://x.com/RAEinforma/status/1114146214038188032
 next,siguiente,noun,Si es comienzo de frase traducir como «A continuación»
@@ -332,7 +333,7 @@ plugin,plugin,noun,No se traduce
 plugins,plugins,noun,no se traduce
 pop-up,mensaje / ventana emergente,noun,
 popup,mensaje / ventana emergente,noun,
-portfolio,porfolio,noun,no usar portfolio ni portafolio
+portfolio,porfolio,noun,no usar «portfolio» ni «portafolio»
 POS,TPV,noun,Por «Terminal Punto de Venta» (del inglés «Point Of Sale»)
 post,entrada,noun,
 post type,tipo de contenido,noun,
@@ -379,7 +380,7 @@ reset,restablecer,verb,
 resource,recurso,noun,
 responsive,adaptable,noun,
 retrieve,recuperar,verb,
-review,reseña / valoración,noun,Depende del contexto se usa reseña (foros) o valoración (directorio de plugins y temas)
+review,reseña / valoración,noun,
 role,rol,noun,
 rollback,retroceso,noun,
 rollback,retroceder,verb,
@@ -413,7 +414,7 @@ site,sitio,noun,"No traducir como «página web» o «sitio web», solo como «s
 site identity,identidad del sitio,noun,Sección del Personalizador
 sitemap,mapa del sitio,noun,
 skin,estilo,noun,
-skip,omitir,verb,
+skip,omitir / saltar,verb,
 skipped,omitido,noun,
 slide,deslizar,verb,No confundir con el nombre «slide»: diapositiva
 slide,diapositiva,noun,Cada elemento de un carrusel (slider)
@@ -439,6 +440,7 @@ stop words,palabras vacías,expression,Se refiere a palabras que no se tienen en
 streaming,transmisión,noun,
 string,cadena,noun,
 stylesheet,hoja de estilos,noun,
+submission,envío,noun,
 subscriber,suscriptor,noun,
 successful,correcto,noun,
 successfully,correctamente,adverb,
@@ -482,11 +484,11 @@ update,actualización,noun,
 update,actualizar,verb,
 updated,actualizado,noun,
 upgrade,actualización,noun,
-upgrade,actualizar,verb,"«actualizar» si es a una nueva versión, «mejorar» si es a un plan superior"
-upload,subida,noun,No utilizar: carga (incorrecto)
-upload,subir,verb,No utilizar: cargar (incorrecto)
+upgrade,mejorar / actualizar,verb,"«actualizar» si es a una nueva versión, «mejorar» si es a un plan superior"
+upload,subida,noun,No utilizar «carga»
+upload,subir,verb,No utilizar «cargar»
 uploaded,subido,adverb,
-upsell,venta dirigida,expression,
+upsell,venta dirigida,noun,
 upsells,ventas dirigidas,expression,
 uptime,tiempo de actividad,noun,"Se refiere al tiempo de actividad de un sitio, asociado normalmente a características de los servidores"
 URI,URI,noun,No se traduce
