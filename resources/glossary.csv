@@ -146,7 +146,7 @@ e-mail,"correo electrónico",noun,
 ebook,"libro electrónico",noun,
 ecommerce,"comercio electrónico",noun,
 email,"correo electrónico",noun,"En textos largos siempre «correo electrónico», en cadenas cortas de interfaz (botones, etiquetas, menús, títulos breves) se acepta «correo». No utilizar: email, correo e, e-mail, Correo Electrónico (con E mayúscula)."
-"email address","dirección de correo electrónico",noun,"En textos largos siempre «dirección correo electrónico», en cadenas cortas de interfaz (botones, etiquetas, menús, títulos breves) se acepta «dirección de correo». "
+"email address","dirección de correo electrónico",noun,"En textos largos siempre «dirección de correo electrónico», en cadenas cortas de interfaz (botones, etiquetas, menús, títulos breves) se acepta «dirección de correo». "
 embed,incrustar,verb,
 Embedded,Incrustado,adjective,Incrustado
 enable,activar,verb,"Casi siempre es activar, pero a veces tiene sentido de «permitir»"
@@ -163,8 +163,9 @@ excerpt,extracto,noun,
 "excluding tax","impuestos no incluidos",expression,
 expand,expandir,verb,
 expiration,caducidad,noun,"Según el contexto se puede usar «vencimiento» pero NO «expiración»"
-expire,caduca,verb,"No usar «expira»"
+expire,caducar,verb,"No usar «expirar»"
 expired,caducado,noun,"No usar «expirado»"
+expires,caduca,verb,"No usar «expira»"
 "F jS, Y","j \d\e F \d\e Y",expression,"Formato de fecha al español"
 "fancy permalink","enlace permanente amigable",noun,
 FAQ,FAQ,noun,"No se traduce. En textos explicativos también vale «preguntas frecuentes»."

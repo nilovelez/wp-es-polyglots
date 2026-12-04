@@ -141,7 +141,7 @@ Obligatorio. Formato: término inglés (categoría) → traducción — nota. La
 - ebook (noun) → libro electrónico
 - ecommerce (noun) → comercio electrónico
 - email (noun) → correo electrónico — En textos largos siempre «correo electrónico», en cadenas cortas de interfaz (botones, etiquetas, menús, títulos breves) se acepta «correo». No utilizar: email, correo e, e-mail, Correo Electrónico (con E mayúscula).
-- email address (noun) → dirección de correo electrónico — En textos largos siempre «dirección correo electrónico», en cadenas cortas de interfaz (botones, etiquetas, menús, títulos breves) se acepta «dirección de correo».
+- email address (noun) → dirección de correo electrónico — En textos largos siempre «dirección de correo electrónico», en cadenas cortas de interfaz (botones, etiquetas, menús, títulos breves) se acepta «dirección de correo».
 - embed (verb) → incrustar
 - Embedded (adjective) → Incrustado — Incrustado
 - enable (verb) → activar — Casi siempre es activar, pero a veces tiene sentido de «permitir»
@@ -158,8 +158,9 @@ Obligatorio. Formato: término inglés (categoría) → traducción — nota. La
 - excluding tax (expression) → impuestos no incluidos
 - expand (verb) → expandir
 - expiration (noun) → caducidad — Según el contexto se puede usar «vencimiento» pero NO «expiración»
-- expire (verb) → caduca — No usar «expira»
+- expire (verb) → caducar — No usar «expirar»
 - expired (noun) → caducado — No usar «expirado»
+- expires (verb) → caduca — No usar «expira»
 - F jS, Y (expression) → j \d\e F \d\e Y — Formato de fecha al español
 - fancy permalink (noun) → enlace permanente amigable
 - FAQ (noun) → FAQ — No se traduce. En textos explicativos también vale «preguntas frecuentes».
