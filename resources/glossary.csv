@@ -68,11 +68,11 @@ category,categoría,noun,
 changelog,"registro de cambios",noun,
 changeset,"grupo de cambios",noun,
 "Cheatin’ uh?","Haciendo trampas, ¿eh?",expression,
-check,"marcar / comprobar",verb,"Dependiendo del contexto. Por ejemplo: marcar una casilla / comprobar un ajuste"
+check,"marcar / comprobar / revisar",verb,"Dependiendo del contexto. Por ejemplo: marcar una casilla / comprobar un ajuste"
 check,cheque,noun,"En comercio, como medio de pago."
 checkbox,"casilla de verificación",noun,
 checkout,"finalizar compra / pago",noun,"Cuando se refiere a la página de pagos es «Finalizar compra», sino traducir como pago/s, por ejemplo «El cliente procede al pago»"
-clear,vaciar,verb,"Para filtros, «quitar»"
+clear,vaciar,verb,"Para un filtro, «quitar», para un dibujo, «borrar»"
 click,clic,noun,
 click,"hacer clic",verb,"Se pone «clic» sin K (https://www.fundeu.es/consulta/hacer-clic-1753/)"
 "clip art","imagen prediseñada",expression,
@@ -271,6 +271,7 @@ mapping,asignación,expression,"No usar «mapeo»"
 marketplace,mercado,noun,
 masonry,mosaico,adjective,"Los diseños masonry son aquellos que simulan un muro de ladrillos que encajan unos sobre otros."
 media,medios,noun,
+"media file","archivo de medios",noun,
 membership,membresía,noun,
 merchant,vendedor,noun,"En nombres de producto (Merchant Center, Merchant API) no se traduce."
 "meta box","caja meta",expression,

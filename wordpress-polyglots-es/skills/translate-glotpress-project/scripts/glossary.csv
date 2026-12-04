@@ -67,8 +67,11 @@ category,categoría,noun,
 changelog,registro de cambios,noun,
 changeset,grupo de cambios,noun,
 Cheatin’ uh?,"Haciendo trampas, ¿eh?",expression,
+check,marcar / comprobar / revisar,verb,Dependiendo del contexto. Por ejemplo: marcar una casilla / comprobar un ajuste
+check,cheque,noun,"En comercio, como medio de pago."
 checkbox,casilla de verificación,noun,
 checkout,finalizar compra / pago,noun,"Cuando se refiere a la página de pagos es «Finalizar compra», sino traducir como pago/s, por ejemplo «El cliente procede al pago»"
+clear,vaciar,verb,"Para un filtro, «quitar», para un dibujo, «borrar»"
 click,clic,noun,
 click,hacer clic,verb,Se pone «clic» sin K (https://www.fundeu.es/consulta/hacer-clic-1753/)
 clip art,imagen prediseñada,expression,
@@ -110,6 +113,7 @@ customer,cliente,noun,
 customize,personalizar,verb,
 Customizer,Personalizador,noun,
 daily Archive,archivo diario,noun,
+dashboard,escritorio,noun,No utilizar «tablero» o «panel de control». El de un servicio externo se traduce preferentemente como «panel».
 debug,depurar,verb,
 debug,depuración,noun,
 defaults to,por defecto es,noun,
@@ -256,6 +260,7 @@ map,asignar,verb,No usar «mapear»
 mapping,asignación,expression,No usar «mapeo»
 marketplace,mercado,noun,
 masonry,mosaico,adjective,Los diseños masonry son aquellos que simulan un muro de ladrillos que encajan unos sobre otros.
+media file,archivo de medios,noun,
 membership,membresía,noun,
 merchant,vendedor,noun,"En nombres de producto (Merchant Center, Merchant API) no se traduce."
 meta box,caja meta,expression,
@@ -293,6 +298,7 @@ order,pedido / orden,noun,"En una tienda online, como nombre se refiere al «ped
 order,pedir / encargar / realizar pedido / ordenar,verb,Usar «ordenar» solo para referirse al orden de elementos. Si es en una tienda siempre se refiere a algo relacionado con pedidos 
 packing slip,albarán,expression,
 padding,relleno,noun,Término de CSS
+page,página,noun,
 parallax,paralaje,noun,
 path,ruta,noun,
 pattern,patrón,noun,
@@ -344,6 +350,7 @@ rating,valoración / puntuación,noun,Usar «valoración» en el directorio de p
 receipt,recibo,noun,
 receiver,destinatario,noun,No usar receptor
 recipient,destinatario,noun,Se refiere al destinatario de un correo electrónico
+recurring,periódico,adjective,"Se prefiere «periódico», pero «recurrente» también se acepta. No usar «repetido»."
 refactor,reprogramar / rediseñar,verb,Según el contexto (programación/diseño) usar una traducción u otra.
 refund,reembolso,noun,
 refund,reembolsar,verb,
@@ -371,6 +378,7 @@ save,"guardar o ahorrar, según contexto",verb,No utilizar «salvar» (incorrect
 scan,explorar,verb,
 scan,exploración,noun,
 schema,schema,noun,"Referido a metadatos estructurados, no se traduce"
+scope,extensión / ámbito,noun,"«Extensión», en la cabecera de una tabla (col, row, colgroup, rowgroup). «Ámbito», el alcance de un permiso o un ajuste."
 screen,pantalla,noun,
 screening,proyección / emisión,noun,
 scroll,desplazamiento,noun,
@@ -398,6 +406,7 @@ slider,carrusel / control deslizante,noun,"Traducir como «carrusel» para pases
 slug,slug,noun,No se traduce
 snapshot,instantánea,noun,
 snippet,fragmento de código,noun,"No se traduce cuando se refiera a las cajas de resultado de búsqueda (snippets, rich snippets / snippets enriquecidos)"
+social media,redes sociales,expression,
 sorry,lo siento,noun,"No utilizar:
 Lo sentimos (Incorrecto)
 Perdona (Incorrecto)"
@@ -448,6 +457,7 @@ troubleshoot,diagnosticar,verb,
 troubleshooting,diagnosticar,verb,
 tweak,retoque,noun,
 two-factor,dos pasos,noun,
+two-factor authentication,identificación en dos pasos,expression,No utilizar «autenticación de dos factores». La sigla 2FA se deja.
 unable,no se ha podido,expression,
 unapproved,sin aprobar,adjective,"Se refiere a un comentario o mensaje que, a pesar de haber sido aprobado previamente, se considera que no debería estarlo y se pasa a no aprobado."
 up-sell,venta dirigida,expression,
@@ -483,29 +493,17 @@ worth,valor,adverb,
 wrapper,envoltura,noun,Se refiere a la envoltura alrededor de las imágenes que funciona como margen de las mismas
 XML-RPC,XML-RPC,noun,No se traduce
 yearly archive,archivo anual,noun,
+zoom,ampliación,noun,
+zoom,ampliar / acercar,verb,
 zoom in,ampliar / acercar,verb,
 zoom out,reducir / alejar,verb,
-two-factor authentication,identificación en dos pasos,expression,No usar «autenticación de dos factores». La sigla 2FA se deja.
-recurring,periódico,adjective,"Al traducir, usar «periódico»; «recurrente» también se acepta y no es motivo para cambiar una traducción."
-scope,extensión,noun,"Se refiere a la extensión de la cabecera en una tabla. Valores: col, row, colgroup, rowgroup"
-scope,ámbito,noun,"Alcance de un permiso, un ajuste o una regla («el ámbito de la regla»). «extensión» es solo para la cabecera de una tabla."
-zoom,ampliar / acercar,expression,"Fundeu recomienda usar en español la adaptación «zum», según aconsejan las Academias de la Lengua, pero su uso no está muy extendido.
-https://www.fundeu.es/recomendacion/zum/"
-zoom,ampliación,noun,Como sustantivo («nivel de ampliación»).
-page,página,noun,
-clear,vaciar,verb,"«vaciar» es para contenidos (papelera, caché). Para dejar de aplicar un filtro, «quitar» o «limpiar»: *Clear filters* = «Quitar filtros», no «Borrar filtros» ni «Vaciar filtros». Para lo que se dibuja, se selecciona o se escribe (un dibujo, un contorno, un campo) o para elementos sueltos (ejecuciones, pegatinas), «borrar»: *Clear the drawing* = «Borra el dibujo», no «Vacía el dibujo»."
 media,medios,noun,"También *media item* / *media file* = «archivo de medios», no «archivo multimedia»."
-Dashboard,Escritorio,noun,"No utilizar «tablero» o «panel de control». Es el nombre de WordPress; el *dashboard* de un servicio externo, preferentemente «panel», aunque «escritorio» también vale."
-social media,redes sociales,expression,En español de España lo normal es «redes sociales».
-check,marcar / comprobar / revisar,verb,"Según el contexto: marcar una casilla, comprobar un ajuste. «Revisar» también es correcto (revisa los campos, revisa el registro): no cambiarlo por «comprobar»."
-check,cheque,noun,"En comercio, como medio de pago."
 writable,tener permisos de escritura,expression,"También son correctas «se puede escribir» y «permite escritura» (no se puede escribir en la carpeta, la carpeta no permite escritura): no cambiarlas. No usar «escribible»."
 RSVP,confirmación de asistencia,noun,En plugins de eventos: la respuesta de un asistente y el formulario o la pestaña para darla. Verbo: «confirmar asistencia». No dejar «RSVP».
 check-in,registro de asistencia,noun,"En plugins de eventos: marcar a un asistente como llegado. «Quitar registro de asistencia», «Filtrar por registro de asistencia»."
 email,correo electrónico,noun,"En textos largos (descripciones, párrafos, preguntas frecuentes), siempre «correo electrónico», también en «dirección de correo electrónico». En cadenas cortas de interfaz (botones, etiquetas, menús, títulos breves), «correo» también vale. No utilizar: email, correo e, e-mail, Correo Electrónico (con E mayúscula). email address = dirección de correo electrónico."
 badge,insignia / acreditación / distinción,noun,"«Insignia» encaja sobre todo en productos (el cartelito de «en oferta»). Para el globo con un contador junto a un elemento del menú, «distintivo» también vale."
 toggle,conmutador,noun,«Interruptor» también vale para algo que se enciende y se apaga: no es motivo para cambiar una traducción.
-toggle,cambiar / alternar,verb,
 "Chinese, Simplified",chino simplificado,noun,No «chino (China)». Se traduce la variante que dice el original.
 "Chinese, Traditional",chino tradicional,noun,No «chino (Taiwán)». Se traduce la variante que dice el original.
 default,por defecto,noun,No usar «predeterminado».

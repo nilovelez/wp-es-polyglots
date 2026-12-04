@@ -68,13 +68,13 @@ Obligatorio. Formato: término inglés (categoría) → traducción — nota. La
 - changeset (noun) → grupo de cambios
 - Cheatin’ uh? (expression) → Haciendo trampas, ¿eh?
 - check (noun) → cheque — En comercio, como medio de pago.
-- check (verb) → marcar / comprobar / revisar — Según el contexto: marcar una casilla, comprobar un ajuste. «Revisar» también es correcto (revisa los campos, revisa el registro): no cambiarlo por «comprobar».
+- check (verb) → marcar / comprobar / revisar — Dependiendo del contexto. Por ejemplo: marcar una casilla / comprobar un ajuste
 - check-in (noun) → registro de asistencia — En plugins de eventos: marcar a un asistente como llegado. «Quitar registro de asistencia», «Filtrar por registro de asistencia».
 - checkbox (noun) → casilla de verificación
 - checkout (noun) → finalizar compra / pago — Cuando se refiere a la página de pagos es «Finalizar compra», sino traducir como pago/s, por ejemplo «El cliente procede al pago»
 - Chinese, Simplified (noun) → chino simplificado — No «chino (China)». Se traduce la variante que dice el original.
 - Chinese, Traditional (noun) → chino tradicional — No «chino (Taiwán)». Se traduce la variante que dice el original.
-- clear (verb) → vaciar — «vaciar» es para contenidos (papelera, caché). Para dejar de aplicar un filtro, «quitar» o «limpiar»: *Clear filters* = «Quitar filtros», no «Borrar filtros» ni «Vaciar filtros». Para lo que se dibuja, se selecciona o se escribe (un dibujo, un contorno, un campo) o para elementos sueltos (ejecuciones, pegatinas), «borrar»: *Clear the drawing* = «Borra el dibujo», no «Vacía el dibujo».
+- clear (verb) → vaciar — Para un filtro, «quitar», para un dibujo, «borrar»
 - click (noun) → clic
 - click (verb) → hacer clic — Se pone «clic» sin K (https://www.fundeu.es/consulta/hacer-clic-1753/)
 - clip art (expression) → imagen prediseñada
@@ -115,7 +115,7 @@ Obligatorio. Formato: término inglés (categoría) → traducción — nota. La
 - customize (verb) → personalizar
 - Customizer (noun) → Personalizador
 - daily Archive (noun) → archivo diario
-- Dashboard (noun) → Escritorio — No utilizar «tablero» o «panel de control». Es el nombre de WordPress; el *dashboard* de un servicio externo, preferentemente «panel», aunque «escritorio» también vale.
+- dashboard (noun) → escritorio — No utilizar «tablero» o «panel de control». El de un servicio externo se traduce preferentemente como «panel».
 - debug (noun) → depuración
 - debug (verb) → depurar
 - default (adjective) → por defecto — No usar «predeterminado».
@@ -258,6 +258,7 @@ Obligatorio. Formato: término inglés (categoría) → traducción — nota. La
 - marketplace (noun) → mercado
 - masonry (adjective) → mosaico — Los diseños masonry son aquellos que simulan un muro de ladrillos que encajan unos sobre otros.
 - media (noun) → medios — También *media item* / *media file* = «archivo de medios», no «archivo multimedia».
+- media file (noun) → archivo de medios
 - membership (noun) → membresía
 - merchant (noun) → vendedor — En nombres de producto (Merchant Center, Merchant API) no se traduce.
 - meta box (expression) → caja meta
@@ -345,7 +346,7 @@ Obligatorio. Formato: término inglés (categoría) → traducción — nota. La
 - receipt (noun) → recibo
 - receiver (noun) → destinatario — No usar receptor
 - recipient (noun) → destinatario — Se refiere al destinatario de un correo electrónico
-- recurring (adjective) → periódico — Al traducir, usar «periódico»; «recurrente» también se acepta y no es motivo para cambiar una traducción.
+- recurring (adjective) → periódico — Se prefiere «periódico», pero «recurrente» también se acepta. No usar «repetido».
 - refactor (verb) → reprogramar / rediseñar — Según el contexto (programación/diseño) usar una traducción u otra.
 - refund (noun) → reembolso
 - refund (verb) → reembolsar
@@ -374,8 +375,7 @@ Obligatorio. Formato: término inglés (categoría) → traducción — nota. La
 - scan (noun) → exploración
 - scan (verb) → explorar
 - schema (noun) → schema — Referido a metadatos estructurados, no se traduce
-- scope (noun) → extensión — Se refiere a la extensión de la cabecera en una tabla. Valores: col, row, colgroup, rowgroup
-- scope (noun) → ámbito — Alcance de un permiso, un ajuste o una regla («el ámbito de la regla»). «extensión» es solo para la cabecera de una tabla.
+- scope (noun) → extensión / ámbito — «Extensión», en la cabecera de una tabla (col, row, colgroup, rowgroup). «Ámbito», el alcance de un permiso o un ajuste.
 - screen (noun) → pantalla
 - screening (noun) → proyección / emisión
 - scroll (noun) → desplazamiento
@@ -403,7 +403,7 @@ Obligatorio. Formato: término inglés (categoría) → traducción — nota. La
 - slug (noun) → slug — No se traduce
 - snapshot (noun) → instantánea
 - snippet (noun) → fragmento de código — No se traduce cuando se refiera a las cajas de resultado de búsqueda (snippets, rich snippets / snippets enriquecidos)
-- social media (expression) → redes sociales — En español de España lo normal es «redes sociales».
+- social media (expression) → redes sociales
 - sorry (noun) → lo siento — No utilizar: Lo sentimos (Incorrecto) Perdona (Incorrecto)
 - Spam (noun) → Spam — No se traduce
 - spinner (noun) → icono de carga — Se refiere al icono que aparece en los temas mientras se carga el contenido
@@ -439,7 +439,6 @@ Obligatorio. Formato: término inglés (categoría) → traducción — nota. La
 - ticket (noun) → tique / entrada — Traducir tickets a tiques igualmente (RAE, Fundeu)
 - timer (noun) → temporizador
 - toggle (noun) → conmutador — «Interruptor» también vale para algo que se enciende y se apaga: no es motivo para cambiar una traducción.
-- toggle (verb) → cambiar / alternar
 - token (noun) → token — (no se traduce)
 - tools (noun) → herramientas — Nombre de menú principal de WordPress
 - tooltip (noun) → información emergente
@@ -454,7 +453,7 @@ Obligatorio. Formato: término inglés (categoría) → traducción — nota. La
 - troubleshooting (verb) → diagnosticar
 - tweak (noun) → retoque
 - two-factor (noun) → dos pasos
-- two-factor authentication (expression) → identificación en dos pasos — No usar «autenticación de dos factores». La sigla 2FA se deja.
+- two-factor authentication (expression) → identificación en dos pasos — No utilizar «autenticación de dos factores». La sigla 2FA se deja.
 - unable (expression) → no se ha podido
 - unapproved (adjective) → sin aprobar — Se refiere a un comentario o mensaje que, a pesar de haber sido aprobado previamente, se considera que no debería estarlo y se pasa a no aprobado.
 - up-sell (expression) → venta dirigida
@@ -490,7 +489,7 @@ Obligatorio. Formato: término inglés (categoría) → traducción — nota. La
 - writable (expression) → tener permisos de escritura — También son correctas «se puede escribir» y «permite escritura» (no se puede escribir en la carpeta, la carpeta no permite escritura): no cambiarlas. No usar «escribible».
 - XML-RPC (noun) → XML-RPC — No se traduce
 - yearly archive (noun) → archivo anual
-- zoom (expression) → ampliar / acercar — Fundeu recomienda usar en español la adaptación «zum», según aconsejan las Academias de la Lengua, pero su uso no está muy extendido. https://www.fundeu.es/recomendacion/zum/
-- zoom (noun) → ampliación — Como sustantivo («nivel de ampliación»).
+- zoom (noun) → ampliación
+- zoom (verb) → ampliar / acercar
 - zoom in (verb) → ampliar / acercar
 - zoom out (verb) → reducir / alejar
