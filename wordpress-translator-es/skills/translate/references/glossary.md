@@ -441,7 +441,7 @@ Obligatorio. Formato: término inglés (categoría) → traducción — nota. La
 - template (noun) → plantilla — No utilizar: tema (Incorrecto)
 - theme (noun) → tema — No utilizar: plantilla (Incorrecto)
 - thumbnail (noun) → miniatura
-- ticket (noun) → tique / entrada — Traducir tickets a tiques igualmente (RAE, Fundeu)
+- ticket (noun) → tique — Se aceptan «tique» y «ticket», pero no usar «entrada» para que no haya confusión con las publicaciones.
 - timer (noun) → temporizador
 - toggle (noun) → conmutador — «Interruptor» también vale para algo que se enciende y se apaga.
 - toggle (verb) → cambiar / alternar
