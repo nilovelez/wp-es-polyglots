@@ -446,6 +446,9 @@ def cmd_merge(args):
 
 
 COMMANDS = {'prepare': cmd_prepare, 'merge': cmd_merge, 'fetch': cmd_fetch, 'precheck': cmd_precheck, 'size': cmd_size, 'lint': cmd_lint}
+# Options each command accepts; anything else starting with "-" (such as --help) prints the help.
+OPTIONS = {'prepare': {'--translate', '--window', '--force'}, 'merge': {'--translate'},
+           'fetch': {'--untranslated'}, 'precheck': {'--window'}, 'size': {'--translate', '--window'}, 'lint': set()}
 
 
 if __name__ == '__main__':
@@ -455,6 +458,7 @@ if __name__ == '__main__':
         a, b = argv[k + 1].split('-')
         po_tool.RANGE = (int(a), int(b))
         del argv[k:k + 2]
-    if not argv or argv[0] not in COMMANDS:
+    if not argv or argv[0] not in COMMANDS or any(
+            a.startswith('-') and a not in OPTIONS[argv[0]] for a in argv[1:]):
         sys.exit(__doc__)
     COMMANDS[argv[0]](argv[1:])
