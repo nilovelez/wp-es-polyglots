@@ -18,9 +18,9 @@ The moderator's personal settings (wordpress.org username, scratch folder) are i
 - The moderator uploads, imports, approves and rejects in translate.wordpress.org. The session never does.
 - In reports, name strings by their source text, never by entry number.
 
-## Production rounds: direct review and translation
+## Work rounds: direct review and translation
 
-Production is not training. In a production round the session runs the batch with Haiku and hands over Haiku's files untouched: no fixes of its own, no substitutions, no audit. It reports Haiku's changes, doubts and reject proposals. Training rounds (`review/README.md`) happen only when the moderator asks for them.
+Work rounds clear the queue, and the point is speed. The session runs the batch with Haiku and hands over Haiku's files untouched: no fixes of its own, no substitutions, no audit, no comments of its own. Doubts and their discussion belong to training rounds (`review/README.md`), which happen only when the moderator asks for them.
 
 1. **The moderator gives URLs.**
    - `status=waiting`: review.
@@ -46,15 +46,14 @@ Production is not training. In a production round the session runs the batch wit
    - Translation: the merged `rounds/$r/<project>-es_ES.po` → `rounds/output/$r-translated.po`.
    - String count: `grep -c '^msgid '` minus 1.
 6. **Report** in the format below.
-7. **Decisions on doubts** go back to the same Haiku session: `review/resume_round.sh <NNN-slug> "<decisions>"`, in the background. It prints Haiku's answer and leaves the files in `rounds/$r/fix/`; copy the new file to `rounds/output/` again. Never apply the decisions by hand.
+7. **If the moderator answers a doubt**, the decision goes back to the same Haiku session: `review/resume_round.sh <NNN-slug> "<decisions>"`, in the background. It prints Haiku's answer and leaves the files in `rounds/$r/fix/`; copy the new file to `rounds/output/` again. Never apply the decisions by hand.
 8. **"Todo importado"**: move `rounds/output/*.po` to `rounds/output/archive/`. Files of rejected batches are deleted.
 
 Fuzzy strings: approving the imported waiting strings also approves the matching pending fuzzy ones, so the flow is the same as for waiting strings. Do not tell the moderator they need a separate approval.
 
 ### Report format (in Spanish)
 
-- **Listos para importar**: one block per file, titled «**NNN Proyecto, subproyecto** (N cambios de M)», with the Importar and Después links and the main changes.
-- **Pendiente de tu respuesta**, when there are doubts.
+- **Listos para importar**: one block per file, titled «**NNN Proyecto, subproyecto** (N cambios de M)», with the Importar and Después links and the main changes. If Haiku has a real doubt, one line inside its block, with no recommendation.
 - **Sin cambios, aprobar directamente.**
 - After `---`, **Rechazar o importar ya corregido**: reject link, import link and Después link.
 
@@ -80,7 +79,7 @@ Haiku sometimes gets the Después link wrong (without the user): always give the
 Last updated: 2026-12-05.
 
 - `main` matches `origin/main`. `rounds/output/` is empty: everything delivered was imported or rejected and archived.
-- **Last round used: 742.** The next one is 743.
+- **Last round used: 750.** The next one is 751.
 - `dist/` is current.
 
 ## Open items
