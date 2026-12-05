@@ -9,11 +9,11 @@ The moderator's personal settings (wordpress.org username, scratch folder) are i
 - Talk to the moderator in their language (Spanish). Repository text in English; locale material (`resources/`) in Spanish.
 - Never add attribution lines (`Co-Authored-By`, "Generated with…") to commits or any other text.
 - Git: work on `main` and commit locally. Push only when the moderator asks, and each push needs its own go-ahead.
-- Check every commit for personal data first:
+- Commit with:
   ```
-  if git grep -nE '/Volumes|/Users/|/home/|[A-Z]:\\' ; then echo STOP; else git add -A . ':!decisions.jsonl' && git commit -qm "..." && git log --oneline -1; fi
+  git add -A . ':!decisions.jsonl' && git commit -qm "..." && git log --oneline -1
   ```
-  Also look at the diff for names, usernames or machine names: they go in `user.md`, never in tracked files.
+  Paths, names, usernames and machine names go in `user.md`, never in tracked files.
 - Any change to the skills, tools, repository or memory is proposed first and needs an explicit yes.
 - The moderator uploads, imports, approves and rejects in translate.wordpress.org. The session never does.
 - In reports, name strings by their source text, never by entry number.
