@@ -4,7 +4,18 @@ Workbench of the es_ES Polyglots team to translate and review WordPress strings 
 
 The repository works wherever it is cloned: never write local paths, machine names or personal names into tracked files.
 
-Read first: [README.md](README.md) (subprojects and layout), [docs/status.md](docs/status.md) (current milestone, open questions) and [docs/workflow.md](docs/workflow.md) (how we work).
+## Session start
+
+1. Read `user.md` at the repository root: the user's personal settings (`wporg_user`, their wordpress.org username; `scratch`, the folder for temporary files and sandboxes, outside the repository). It is ignored by git. If it does not exist, ask the user for their wordpress.org username and the folder they want for temporary files, and create it:
+   ```
+   # Local user settings
+
+   wporg_user: <username>
+   scratch: <absolute path>
+   ```
+2. Read [HANDOFF.md](HANDOFF.md): how a working session runs and where the last one stopped. Continue from there.
+
+Also read: [README.md](README.md) (subprojects and layout), [docs/status.md](docs/status.md) (current milestone, open questions) and [docs/workflow.md](docs/workflow.md) (how we work).
 
 ## Languages
 
