@@ -19,7 +19,8 @@ while IFS= read -r line; do
   i=$((i + 1))
   (( i > 8 )) && { echo "More than 8 rounds: split the list." >&2; break; }
   name=${line%% *}; msg=${line#* }
-  sb=$SCRATCH/haiku-temp$([ $i -gt 1 ] && echo -$i)
+  sb=$SCRATCH/haiku-temp
+  (( i > 1 )) && sb+=-$i
   (( i > 1 )) && sleep 30
   (WPORG_USER=$USER_WP WORKFLOW=1 KEEP_SESSION=1 "$REPO/review/run_round.sh" "$sb" "$name" "$msg" \
     > "$SCRATCH/tools/$name.out" 2>&1; echo "=== $name done") &
