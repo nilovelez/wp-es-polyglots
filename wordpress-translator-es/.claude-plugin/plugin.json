@@ -1,7 +1,7 @@
 {
   "name": "wordpress-translator-es",
   "description": "Translate and review WordPress strings into Spanish (Spain, es_ES) with the es_ES team's glossary and style guide: a .po in, a .po out.",
-  "version": "0.3.2",
+  "version": "0.3.3",
   "author": {
     "name": "WordPress es_ES Polyglots team"
   }
