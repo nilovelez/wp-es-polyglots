@@ -76,10 +76,10 @@ Haiku sometimes gets the Después link wrong (without the user): always give the
 
 ## Current state
 
-Last updated: 2026-12-06.
+Last updated: 2026-12-09.
 
 - `main` matches `origin/main`. `rounds/output/` is empty: everything delivered was imported or rejected and archived.
-- **Last round used: 833.** The next one is 834.
+- **Last round used: 893.** The next one is 894.
 - `dist/` is current.
 
 ## Open items
