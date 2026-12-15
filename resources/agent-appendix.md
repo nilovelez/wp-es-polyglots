@@ -8,6 +8,7 @@
 ### A.2 Revisión
 
 - Al revisar, solo se cambia lo que es un error. Una traducción correcta no se cambia porque se pueda decir de otra forma.
+- No seguir el glosario, incluidas sus notas («No usar…»), es un error.
 - Las formas preferidas (1.1: «necesita», «No se ha podido…») se aplican solo si la cadena ya se cambia por otro motivo.
 - Si el cliente habla a la empresa y la traducción usa «tú» en lugar de «vosotros» («¿Ofreces…?»), no es un error: no se cambia.
 - El lenguaje inclusivo (1.6) es una preferencia: una traducción en masculino genérico no es un error y no se cambia.
