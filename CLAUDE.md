@@ -24,7 +24,7 @@ Also read: [README.md](README.md) (subprojects and layout), [docs/status.md](doc
 
 ## Before translating or reviewing
 
-Read `resources/style-guide.md`, `resources/guide-exceptions.md`, `resources/agent-appendix.md`, `resources/glossary.csv` and `resources/glossary-overrides.csv` (glossary notes, such as "No usar…", are mandatory; the overrides win). Priority on conflict: the reviewer's instructions → glossary → style guide.
+Read `resources/translation-guidelines.md`, `resources/guide-exceptions.md`, `resources/agent-appendix.md`, `resources/glossary.csv` and `resources/glossary-overrides.csv` (glossary notes, such as "No usar…", are mandatory; the overrides win). Priority on conflict: the reviewer's instructions → glossary → translation guidelines. `resources/general-rules.md` holds the team rules for human translators (published in the handbook with the guidelines); the skills do not include it.
 
 ## Rules
 

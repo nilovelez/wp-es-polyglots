@@ -1,6 +1,6 @@
 # Flujo de moderación de cadenas *waiting* (es_ES)
 
-Flujo de trabajo para quien modera traducciones pendientes (PTE del proyecto para el locale, o GTE del locale) en translate.wordpress.org. No es una guía para colaboradores: las reglas de traducción y los criterios de veredicto están en `resources/style-guide.md` y en el glosario (`resources/glossary.csv`).
+Flujo de trabajo para quien modera traducciones pendientes (PTE del proyecto para el locale, o GTE del locale) en translate.wordpress.org. No es una guía para colaboradores: las reglas de traducción y los criterios de veredicto están en `resources/translation-guidelines.md` (y `resources/agent-appendix.md` para agentes) y en el glosario (`resources/glossary.csv`).
 
 ---
 

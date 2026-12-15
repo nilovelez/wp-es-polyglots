@@ -184,6 +184,7 @@ Obligatorio. Formato: término inglés (categoría) → traducción — nota. La
 - frontend (noun) → portada / vista pública / parte pública
 - Full Site Editing (expression) → edición completa del sitio
 - fuzzy (noun) → impreciso/a
+- g:i a (expression) → H:i
 - gallery (noun) → galería
 - gamification (noun) → ludificación
 - gateway (noun) → pasarela — Se refiere a pasarelas de pago
@@ -239,7 +240,7 @@ Obligatorio. Formato: término inglés (categoría) → traducción — nota. La
 - license (noun) → licencia
 - lightbox (noun) → caja de luz — El efecto emergente al hacer clic en imágenes con fondo opaco
 - link (noun) → enlace — no usar «link», «vínculo» ni «liga»
-- link (verb) → enlazar — No usar «vincular», «linkear» ni ninguna otra cosa
+- link (verb) → enlazar / relacionar — Para enlaces, se usa «enlazar», para relaciones, «vincular» o «relacionar» no usar «linkear»
 - link juice (expression) → zumo de enlaces
 - listing (noun) → anuncio / catálogo / ficha — De forma general usar «anuncio(s)», si es un catálogo de clasificados se puede usar «catálogo» y en casos particulares (ofertas de empleo, etc) usar el adecuado al producto: «oferta», «inmueble», etc
 - locale (noun) → configuración regional
@@ -408,7 +409,7 @@ Obligatorio. Formato: término inglés (categoría) → traducción — nota. La
 - snapshot (noun) → instantánea
 - snippet (noun) → fragmento de código — No se traduce cuando se refiera a las cajas de resultado de búsqueda (snippets, rich snippets / snippets enriquecidos)
 - social media (expression) → redes sociales
-- sorry (noun) → lo siento — No utilizar: Lo sentimos (Incorrecto) Perdona (Incorrecto)
+- sorry (interjection) → lo siento — Nota: No utilizar «Perdona». No utilizar «Lo sentimos», salvo cuando el original habla en plural (we): «Sorry, we couldn't…» → «Lo sentimos, no hemos podido…».
 - Spam (noun) → Spam — No se traduce
 - spinner (noun) → icono de carga — Se refiere al icono que aparece en los temas mientras se carga el contenido
 - spoiler (noun) → destripamiento — Fuente: https://www.fundeu.es/recomendacion/destripe-destripar-hacer-spoiler/

@@ -5,13 +5,19 @@
 - Traduce igual la misma cadena y el mismo término en todo el archivo.
 - Si el traductor usa siempre la misma palabra y el glosario dice otra, manda el glosario.
 
-### A.2 Elementos de la interfaz citados
+### A.2 Revisión
 
-- Cuando el texto cita una pestaña, un botón o un menú, usa el nombre que verá el usuario en español. No dejes el inglés con la traducción entre paréntesis.
+- Al revisar, solo se cambia lo que es un error. Una traducción correcta no se cambia porque se pueda decir de otra forma.
+- Las formas preferidas (1.1: «necesita», «No se ha podido…») se aplican solo si la cadena ya se cambia por otro motivo.
+- Si el cliente habla a la empresa y la traducción usa «tú» en lugar de «vosotros» («¿Ofreces…?»), no es un error: no se cambia.
+- El lenguaje inclusivo (1.6) es una preferencia: una traducción en masculino genérico no es un error y no se cambia.
+- Las comillas en pantallas, botones y menús citados son una preferencia: si la traducción no las pone, no se cambia la cadena por eso.
 
-  *a direct 'Settings' action link* → «un enlace de acción directo a Ajustes», no «un enlace de acción directo a Settings (Ajustes)».
+### A.3 Contexto insuficiente
 
-### A.3 Formas preferidas
+- Si no sabes si una acción la ejecuta el usuario o se le propone (1.4) y el contexto (`msgctxt`, comentarios, referencias de archivo) no lo aclara, usa el infinitivo y márcala como duda.
 
-- «necesita» mejor que «requiere».
-- «No se ha podido…» (pretérito perfecto, como el núcleo) mejor que «No se pudo…».
+### A.4 Servicios externos
+
+- No compruebes cómo llama una empresa a sus productos. Deja sin traducir solo lo que la guía o el glosario dan sin traducir; lo demás se traduce.
+- Al revisar, si el traductor ha dejado sin traducir un nombre de otra empresa, no lo cambies: puede saber cómo lo llama esa empresa.

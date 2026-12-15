@@ -1,6 +1,6 @@
 # Status
 
-Last updated: 2026-12-03.
+Last updated: 2026-12-15.
 
 ## Current milestone
 
@@ -17,22 +17,17 @@ Last updated: 2026-12-03.
 
 M1 (reorganize the repository and document the current state) is done.
 
-## In progress: new translator guide (2026-11-22)
+## Done: new translator guide (2026-12-15)
 
-`resources/style-guide.md` becomes the complete version of the published guide (es handbook, "Guía de traductores"): the same points, fully explained, plus the rules the team already applies. It needs no consensus, only a review by the other moderators. Rules that come up later and hang from no point of the guide go to an exceptions file appended at the end; term decisions go to the glossary overrides and `resources/proposals.md`.
+The moderators approved the new guide. It has three parts in `resources/`:
 
-Done: 3.3 plain language, 3.7 capitals (system element named as such), 3.8 changelogs, code names, plugin name and title, third-party interfaces, generic masculine, literal-text quotes, end punctuation, # numbers, HTML tag names; term decisions moved to the glossary overrides.
+- `general-rules.md` ("Normas generales"): team rules for human translators. Only in the handbook page.
+- `translation-guidelines.md` ("Normas de traducción"): the rules a translation must follow, the same for humans and agents. Replaces `style-guide.md`.
+- `agent-appendix.md`: rules only for agents (consistency, how strict a review is, insufficient context, third-party services), appended after the guidelines.
 
-Also done: the guide says what a correct string is, whatever the task. What each task expects (translate, review) is in the prompt of its skill (`SKILL.md`, section 2), written for any locale; the guide's sections 6 and 7 are gone. Agent-only rules for both tasks are in `resources/agent-appendix.md` (consistency, cited interface elements, preferred forms), appended after the guide.
-
-Also done: `resources/guide-exceptions.md` replaces the quick reference; it starts empty, since every rule there was already in the guide, the glossary or the skills. `skill/package.py` concatenates guide, exceptions and agent appendix, and only removes links.
+The handbook page is general rules + guidelines (HTML, published by the reviewer). The agent guide is guidelines + appendix (Markdown, for the external repository). `skill/package.py` concatenates guidelines, exceptions and appendix into the skills' `references/style-guide.md`. Rules that come up later and hang from no point of the guide go to `resources/guide-exceptions.md`; term decisions go to the glossary overrides and `resources/proposals.md`.
 
 Open, to settle with real cases: what counts as a doubt, and where "reads like a translation" starts.
-
-Also done: what is not a rule is out of the guide (translation memory, glossary errata, now in `proposals.md`, file references); the user's explicit instructions are in the skills' contract.
-
-Left:
-1. Later: the HTML version for the handbook.
 
 
 Goal: every tool (a translation skill, a review skill for moderators, an AI agent that pre-reviews incoming translations) uses the same sources: the official translator guide and the official glossary. The skill keeps only the file tools (`po_tool.py`) and the workflows (translate, review), never its own translation rules.
@@ -41,7 +36,7 @@ What a skill or workflow may carry is fine-tuning for its scenario: how strict t
 
 **Translator guide**
 
-1. The reviewer reviews by hand the guide published in the es handbook and `resources/style-guide.md` (inherited: based on the official guide, more complete, with more cases). They report inconsistencies; Claude fixes them in the Markdown.
+1. The reviewer reviews the guide with the other moderators. Done (2026-12-15).
 2. Two versions with the same rules, more complete and better explained than the published one:
    - **Human guide** (HTML): replaces the current page in the es handbook; the reviewer publishes it. Claude creates it when the reviewer asks. It links to the agent guide.
    - **Agent guide** (Markdown): the same rules plus the information for agents; it goes to the WordPress España community's GitHub account.

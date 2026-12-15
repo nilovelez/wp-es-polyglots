@@ -42,7 +42,7 @@ When deciding:
 
 - An entry has an error if it breaks the glossary or the guide, says something different from the source, is badly written, or does not read naturally: it reads like a literal or machine translation, not like a text written directly in the target language. If it follows the glossary and the guide and reads naturally, leave it, even if you would say it another way. An entry that reads naturally but breaks the glossary or the guide is an error.
 - When you change an entry, keep the translator's wording and fix only the error.
-- The glossary is never a preference: apply it in every entry. Only the guide's preferred forms (appendix A.3) are applied when you already change the entry for another reason.
+- The glossary is never a preference: apply it in every entry. Only the guide's preferred forms (1.1; appendix A.2) are applied when you already change the entry for another reason.
 - If the translator always uses another word instead of a glossary term, fix it in every entry where it appears, and adjust the rest of the sentence to it.
 - Check the meaning, not only the terms: who does the action, the relation between words, words added or missing.
 - In changelogs, be more tolerant.

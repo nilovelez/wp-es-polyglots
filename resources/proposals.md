@@ -38,18 +38,19 @@ Estados: **pendiente** (sin proponer) · **propuesta** (enviada al equipo) · **
 | *troubleshooting* | «diagnosticar» (verbo) | Corregir al sustantivo: «diagnóstico» | Revisión del CSV | publicada |
 | *default* | «por defecto» (sustantivo), sin nota | Añadir la nota «No usar "predeterminado"» y la entrada como adjetivo, con la misma nota. En `glossary-overrides.csv` | Rondas 21, 22, 25 y 27 (readmes: «predeterminado» sin corregir) | publicada |
 | *invoice* | «factura», sin nota | Añadir nota: también se admite «recibo» según el contexto. En `glossary-overrides.csv` | Ronda 31 (Gym Class, 2 cadenas) | publicada |
+| *sorry* | «lo siento»; no usar «Lo sentimos» ni «Perdona» | Nota: no usar «Perdona»; «Lo sentimos» solo cuando el original habla en plural (*we*). Categoría: interjección | Revisión de la guía (diciembre de 2026) | publicada |
 | A debatir (sin decisión) | Todo publicado o decidido como está: FAQ, OK, login, vendor, merchant, fee, designation, fixed, preset; *sign out* = «salir», *feed* = «feed», *upsell* = «venta dirigida»; *release* = «versión» (el paquete ya tiene su cadena: «Paquetes de la versión») | Ver el documento de propuestas | Rondas 12 a 21 | descartada |
 
 ## Guía de traductores
 
 | Tema | Propuesta | Origen | Estado |
 |---|---|---|---|
-| Puntuación del original | Se mantiene la puntuación que puede romper algo: los puntos suspensivos finales tal como vienen y los signos de cierre al final. El guion largo «—» se puede sustituir por «:», «;» o «,», y no es motivo para cambiar una traducción. Las comillas pasan a «». | Rondas 04, 09, 10 y 20 | pendiente |
-| Comillas en texto literal | Si toda la cadena es un texto literal para un buscador o un agente de IA (una instrucción, una consulta de ejemplo), se dejan las comillas del original, también las rectas. | Ronda 12 (#176) | pendiente |
-| Numeración «#%d» | «Pedido #%d» se deja con «#», como en el original; no se cambia por «n.º %d». | Ronda 11 (6 cadenas) | pendiente |
-| Interfaces de otros servicios | Cuando un texto cita la interfaz de otro servicio (Google, Cloudflare…), se usa el nombre que tiene en su versión en español; los términos del glosario como «Escritorio» son los de WordPress. | Rondas 19 y 20 | pendiente |
-| Nombres de etiquetas HTML | Los nombres de etiquetas y atributos (*viewport*, *canonical*, *hreflang*, *og:url*) no se traducen cuando nombran la etiqueta. | Ronda 06 | pendiente |
-| Nombre y título del plugin | El nombre del plugin no se traduce («Bugalou for WooCommerce»); la parte descriptiva del título, sí («Bugalou – Chat en vivo, chatbot con IA…»). | Rondas 60 y 61 | pendiente |
-| Nombres de funciones de un plugin | Los nombres de funciones, planes y opciones de un plugin no son nombres propios: solo la primera palabra con mayúscula. | Ronda 02 | pendiente |
-| Cuándo cambiar una cadena (revisión) | Solo se cambia lo que es un error; las formas preferidas («necesita», «No se ha podido…») se aplican solo si ya se cambia la cadena por otro motivo. | Rondas 01 y 03 | pendiente |
-| URL localizadas | Las URL se copian tal cual, salvo tres casos en los que se usa la versión en español: páginas oficiales de WordPress.org (`wordpress.org/plugins/…` → `es.wordpress.org/plugins/…`, igual con *themes*), contenido que existe traducido en otra URL (documentación, ayuda) y vídeos con versión en español (YouTube). | Decisión del revisor (diciembre de 2026) | pendiente |
+| Puntuación del original | Se mantiene la puntuación que puede romper algo: los puntos suspensivos finales tal como vienen y los signos de cierre al final. El guion largo «—» se puede sustituir por «:», «;» o «,», y no es motivo para cambiar una traducción. Las comillas pasan a «». | Rondas 04, 09, 10 y 20 | aprobada |
+| Comillas en texto literal | Si toda la cadena es un texto literal para un buscador o un agente de IA (una instrucción, una consulta de ejemplo), se dejan las comillas del original, también las rectas. | Ronda 12 (#176) | aprobada |
+| Numeración «#%d» | «Pedido #%d» se deja con «#», como en el original; no se cambia por «n.º %d». | Ronda 11 (6 cadenas) | aprobada |
+| Interfaces de otros servicios | Cuando un texto cita la interfaz de otro servicio (Google, Cloudflare…), se usa el nombre que tiene en su versión en español; los términos del glosario como «Escritorio» son los de WordPress. | Rondas 19 y 20 | aprobada |
+| Nombres de etiquetas HTML | Los nombres de etiquetas y atributos (*viewport*, *canonical*, *hreflang*, *og:url*) no se traducen cuando nombran la etiqueta. | Ronda 06 | aprobada |
+| Nombre y título del plugin | El nombre del plugin no se traduce («Bugalou for WooCommerce»); la parte descriptiva del título, sí («Bugalou – Chat en vivo, chatbot con IA…»). | Rondas 60 y 61 | aprobada |
+| Nombres de funciones de un plugin | Los nombres de funciones, planes y opciones de un plugin no son nombres propios: solo la primera palabra con mayúscula. | Ronda 02 | aprobada |
+| Cuándo cambiar una cadena (revisión) | Solo se cambia lo que es un error; las formas preferidas («necesita», «No se ha podido…») se aplican solo si ya se cambia la cadena por otro motivo. | Rondas 01 y 03 | aprobada |
+| URL localizadas | Las URL se copian tal cual, salvo tres casos en los que se usa la versión en español: páginas oficiales de WordPress.org (`wordpress.org/plugins/…` → `es.wordpress.org/plugins/…`, igual con *themes*), contenido que existe traducido en otra URL (documentación, ayuda) y vídeos con versión en español (YouTube). | Decisión del revisor (diciembre de 2026) | aprobada |

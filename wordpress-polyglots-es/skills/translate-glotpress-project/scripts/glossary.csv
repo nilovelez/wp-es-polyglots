@@ -189,6 +189,7 @@ front-end,portada / vista pública,noun,
 frontend,portada / vista pública / parte pública,noun,
 Full Site Editing,edición completa del sitio,expression,
 fuzzy,impreciso/a,noun,
+g:i a,H:i,expression,
 gallery,galería,noun,
 gamification,ludificación,noun,
 gateway,pasarela,noun,Se refiere a pasarelas de pago
@@ -243,7 +244,7 @@ legacy,heredado,adjective,
 library,biblioteca,noun,"No usar librería, que solo se refiere a libros"
 license,licencia,noun,
 lightbox,caja de luz,noun,El efecto emergente al  hacer clic en imágenes con fondo opaco
-link,enlazar,verb,"No usar «vincular», «linkear» ni ninguna otra cosa"
+link,enlazar / relacionar,verb,"Para enlaces, se usa «enlazar», para relaciones, «vincular» o «relacionar» no usar «linkear»"
 link,enlace,noun,"no usar «link», «vínculo» ni «liga»"
 link juice,zumo de enlaces,expression,
 listing,anuncio / catálogo / ficha,noun,"De forma general usar «anuncio(s)», si es un catálogo de clasificados se puede usar «catálogo» y en casos particulares (ofertas de empleo, etc) usar el adecuado al producto: «oferta», «inmueble», etc"
@@ -423,9 +424,7 @@ slug,slug,noun,No se traduce
 snapshot,instantánea,noun,
 snippet,fragmento de código,noun,"No se traduce cuando se refiera a las cajas de resultado de búsqueda (snippets, rich snippets / snippets enriquecidos)"
 social media,redes sociales,expression,
-sorry,lo siento,noun,"No utilizar:
-Lo sentimos (Incorrecto)
-Perdona (Incorrecto)"
+sorry,lo siento,interjection,"Nota: No utilizar «Perdona». No utilizar «Lo sentimos», salvo cuando el original habla en plural (we): «Sorry, we couldn't…» → «Lo sentimos, no hemos podido…»."
 Spam,Spam,noun,No se traduce
 spinner,icono de carga,noun,Se refiere al icono que aparece en los temas mientras se carga el contenido
 spoiler,destripar,verb,Fuente: https://www.fundeu.es/recomendacion/destripe-destripar-hacer-spoiler/

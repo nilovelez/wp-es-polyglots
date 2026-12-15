@@ -6,7 +6,7 @@ wordpress-translator-es/  base skills translate and review: a .po in, a .po out.
   po_tool.py          copy of skill/scripts/po_tool.py (file plumbing only)
   glossary.md         resources/glossary.csv with resources/glossary-overrides.csv merged
                       in, in Markdown: the model reads it whole
-  style-guide.md      resources/style-guide.md, resources/guide-exceptions.md (when it has
+  style-guide.md      resources/translation-guidelines.md, resources/guide-exceptions.md (when it has
                       rules) and resources/agent-appendix.md, concatenated; links removed
 wordpress-polyglots-es/   GlotPress workflow for moderators, on top of the base skills. Each
                           skill folder gets scripts/: glotpress.py, po_tool.py and the merged
@@ -76,7 +76,7 @@ def style_guide():
     """The agents' guide: the guide, then the exceptions (when there are any), then the agent
     appendix, concatenated as they are. Only the links are removed."""
     read = lambda f: open(os.path.join(RES, f), encoding='utf-8').read().strip()
-    parts = [read('style-guide.md')]
+    parts = [read('translation-guidelines.md')]
     exceptions = read('guide-exceptions.md')
     if re.search(r'^\s*- ', exceptions, re.M):
         parts.append(exceptions)

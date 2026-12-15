@@ -1,0 +1,9 @@
+# Normas generales
+
+- El [glosario del núcleo de WordPress](https://translate.wordpress.org/locale/es/default/glossary/), junto con esta página, contienen las directrices principales para las traducciones de WordPress. Se aplican sobre las [normas generales para traductores](https://make.wordpress.org/polyglots/handbook/translating/expectations/) del equipo de Polyglots, comunes a todos los idiomas.
+- Las discusiones sobre cambios en esta guía y en el glosario tendrán lugar en el canal [#polyglots-es](https://wordpress.slack.com/archives/C0B936628M6) del Slack de Make WordPress. Únete [siguiendo estas instrucciones](https://es.wordpress.org/team/handbook/manuales/slack/).
+- Se realizarán los cambios solamente por consenso y basándose en argumentaciones en la misma. Si tienes dudas en cómo traducir algo no lo traduzcas, exponlo antes en Slack.
+- Las revisiones a las traducciones se harán en [https://translate.wordpress.org/locale/es](https://translate.wordpress.org/locale/es/). Los usuarios con permiso de aprobación seguirán esta guía y solo aprobarán aquellas coherentes con la misma. En caso de duda o discrepancia con la gestión de esos usuarios, por ejemplo, la no aprobación de un cambio, se recomienda plantear el caso en los lugares indicados arriba para ser discutido.
+- Si un lote de traducciones tiene muy poca calidad, los usuarios con permiso de aprobación pueden rechazarlo entero, sin tener que justificar cadena por cadena.
+- Si usas traducción automática, IA o traductores en línea, no envíes las traducciones tal cual: tienen que haber sido revisadas siempre por una persona. Si no te encuentras muy seguro de una traducción déjalo para otro miembro de la comunidad. Colabora en lo que te sientas más capacitado.
+- No tomes decisiones sobre cambios en las traducciones, inicia un debate en los lugares indicados. Si realizas cambios en traducciones ya realizadas avisa también en el grupo exponiendo tus motivos.
