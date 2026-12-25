@@ -47,3 +47,19 @@ The team improves the glossary and the rules often. Update from time to time:
 ```
 
 Then restart Claude Code.
+
+### If an old version still shows
+
+`/plugin` shows the installed version of each plugin. If it is still an old one after updating:
+
+1. Run `/plugin marketplace list`. If `wp-es-polyglots` comes from a local folder (for example, an unzipped download of this repository), it never updates by itself. Remove it and install the plugins from GitHub, as in "Setup, once".
+2. If it already comes from GitHub, the local copy may be stale. Run `/plugin marketplace remove wp-es-polyglots`, close Claude Code and delete these two folders, if they exist:
+
+   ```
+   ~/.claude/plugins/marketplaces/wp-es-polyglots
+   ~/.claude/plugins/cache/wp-es-polyglots
+   ```
+
+   Then open Claude Code and install the plugins again.
+
+Do not use an unzipped copy of this repository as the working folder: its `CLAUDE.md` and `resources/` stay at the version you downloaded, and the agent may follow the old guide.
