@@ -53,7 +53,7 @@ Fuzzy strings: approving the imported waiting strings also approves the matching
 
 ### Report format (in Spanish)
 
-- **Listos para importar**: one block per file, titled «**NNN Proyecto, subproyecto** (N cambios de M)», with the Importar and Después links and the main changes. If Haiku has a real doubt, one line inside its block, with no recommendation.
+- **Listos para importar**: one block per file, titled «**NNN Proyecto, subproyecto** (N cambios de M)», with the Importar and Después links. If Haiku has a real doubt, one line inside its block, with no recommendation.
 - **Sin cambios, aprobar directamente.**
 - After `---`, **Rechazar o importar ya corregido**: reject link, import link and Después link.
 
