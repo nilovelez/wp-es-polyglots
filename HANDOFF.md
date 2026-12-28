@@ -78,8 +78,8 @@ Haiku sometimes gets the Después link wrong (without the user): always give the
 
 Last updated: 2026-12-28.
 
-- Plugins at 0.4.2: the round report no longer summarizes the changes, only links and real doubts. `dist/` is current. Check `git status -sb` for commits not pushed yet: installed plugins only see the change after a push.
-- **To test before publishing:** the workflow skills now do several URLs in parallel (one subagent per project, at most 8; the parts of one project one after another), and every file is done by a Haiku subagent, whatever the model of the session. Try it with a real batch, then raise the plugin version and push.
+- Plugins at 0.4.3: the round report gives only links and real doubts; several URLs are done in parallel (one subagent per project, at most 8; the parts of one project one after another); every file is done by a Haiku subagent, whatever the model of the session. `dist/` is current.
+- **Not tested yet with a full batch:** the parallel subagents. The first batch of the review session is the test.
 - **Last round used: 943.** The next one is 944.
 - `rounds/output/` is empty: everything delivered was imported or rejected.
 - **Next step: two sessions.** The moderator splits the work: one session develops and maintains the skills (this repository), and a separate one only reviews and is closed often, so that it does not accumulate context. How the review session is set up is still to be decided.
