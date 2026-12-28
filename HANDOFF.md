@@ -76,17 +76,19 @@ Haiku sometimes gets the Después link wrong (without the user): always give the
 
 ## Current state
 
-Last updated: 2026-12-15.
+Last updated: 2026-12-28.
 
-- `main` matches `origin/main`. `rounds/output/` is empty: everything delivered was imported or rejected and archived.
-- **Last round used: 903.** The next one is 904.
-- `dist/` is current.
+- Plugins at 0.4.2: the round report no longer summarizes the changes, only links and real doubts. `dist/` is current. Check `git status -sb` for commits not pushed yet: installed plugins only see the change after a push.
+- **Last round used: 943.** The next one is 944.
+- `rounds/output/` holds the files of the last batches until the moderator says they are imported.
+- **Next step: two sessions.** The moderator splits the work: one session develops and maintains the skills (this repository), and a separate one only reviews and is closed often, so that it does not accumulate context. How the review session is set up is still to be decided.
 
 ## Open items
 
 Nothing urgent. Raise these only if the moderator does:
 
 - **Guide proposals** (`resources/proposals.md`): nine are *pendiente*, not yet sent to the team; the newest is the localized URL rule.
+- **The final check of a review misses unchanged strings**: `po_tool.py finish` reports straight quotes only in the strings the review changed, and `prepare` gives a total without saying which strings. In a review of 1893 strings, seven kept their straight quotes. The moderator turned down a change to the tool: the model has to follow the rules.
 - **`docs/status.md`**: the HTML version of the guide for the handbook; what counts as a doubt and where "reads like a translation" starts.
 - **Decisions from rounds 738–740 that could reach the glossary** (nothing proposed yet):
   - In Playground, «Blueprint» and «Playground» are not translated, although the glossary says *blueprint* = «modelo»; «blueprint» goes in lowercase except at the start of a sentence or label.
