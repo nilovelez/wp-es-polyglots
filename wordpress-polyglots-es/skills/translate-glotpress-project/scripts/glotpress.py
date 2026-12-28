@@ -370,21 +370,23 @@ def cmd_prepare(args):
             files.append(f)
     print(f'{len(entries)} {status} strings to {skill} in {len(files)} file(s).')
     if len(files) == 1:
-        print(f'Now use the {skill} skill of the wordpress-translator-es plugin on: {files[0]}')
+        print(f'Start a subagent with the model Haiku (`model: haiku`) and give it only this task: "Use the {skill} '
+              f'skill of the wordpress-translator-es plugin on {files[0]}. Follow it fully. Answer only with the path '
+              f'of the file it gives, the number of changes and its doubts."')
     else:
-        print(f'Do the parts one at a time, in order, never in parallel. For each part, start a subagent (a new, '
-              f'clean context) and give it only this task: "Use the {skill} skill of the wordpress-translator-es '
-              f'plugin on <part file>. Follow it fully. Answer only with the path of the file it gives and its '
-              f'doubts." Wait for it before starting the next part:')
+        print(f'Do the parts one at a time, in order, never in parallel. For each part, start a subagent with the '
+              f'model Haiku (`model: haiku`), in a new, clean context, and give it only this task: "Use the {skill} skill of the wordpress-translator-es '
+              f'plugin on <part file>. Follow it fully. Answer only with the path of the file it gives, the '
+              f'number of changes and its doubts." Wait for it before starting the next part:')
         for f in files:
             print(f'   {f}')
         print(f'When all the parts are done, run: {_py()} {os.path.abspath(__file__)} merge {name}'
               f'{" --translate" if translate else ""}')
         print('It joins the parts into one file. Give the user that file and the doubts of all the parts.')
-        print('The user asking for this work is already the request for these subagents: start them '
-              'without asking for permission.')
         print(f'If you cannot start subagents, tell the user, and offer to {skill} one part per new conversation '
               'and then run merge.')
+    print('The user asking for this work is already the request for the subagents: start them '
+          'without asking for permission.')
     print(f'When the skill gives the file, add this import URL to your answer: {imp}')
     for line in _links(path, translate, status):
         print(line)

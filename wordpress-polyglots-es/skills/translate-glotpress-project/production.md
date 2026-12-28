@@ -9,9 +9,10 @@ The links need the moderator's wordpress.org username. `prepare` prints them wit
 ## Before running
 
 - **Folders:** number the rounds in order (001, 002…) and give each one its own folder, `rounds/NNN-<project>/`, so that the files of different projects never mix. Run `prepare` and `merge` inside it.
+- **Subagents:** they do all the reviewing and translating, always with the model Haiku (`model: haiku`), whatever the model of this conversation. This conversation only prepares, merges, checks and reports.
 - **Several URLs:** different projects are done in parallel; the parts of one project never are.
   1. Run `prepare` for every URL, each in its own folder. The ones that print `STOP` go straight to the report.
-  2. Start one subagent per project, all in the same message, at most 8 at a time; when one finishes, start the next project. A project with one file is also done in a subagent, with this prompt: "Use the `review` skill (`translate` for a translation) of the wordpress-translator-es plugin on <file>. Follow it fully. Answer only with the path of the file it gives, the number of changes and its doubts."
+  2. Start one subagent per project, all in the same message, at most 8 at a time; when one finishes, start the next project. Give each one the task that `prepare` printed for it.
   3. For a project with several parts, start only its first part. Start each next part when the previous one finishes, without waiting for the other projects, and run `merge` after the last one.
   4. When all the projects are done, check the results and give one report.
 - **Stable and dev of the same plugin:** they share translations; what is done in one appears in the other. If both are given, or the URL is one of them, count the strings of both and do only the one with more. Say so in the report.
