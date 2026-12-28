@@ -8,7 +8,12 @@ The links need the moderator's wordpress.org username. `prepare` prints them wit
 
 ## Before running
 
-- **Several URLs:** do them one after another, each one fully (its parts in subagents, as the skill says), and give one report at the end. Number the rounds in order (001, 002…) and give each one its own folder, `rounds/NNN-<project>/`, so that the files of different projects never mix.
+- **Folders:** number the rounds in order (001, 002…) and give each one its own folder, `rounds/NNN-<project>/`, so that the files of different projects never mix. Run `prepare` and `merge` inside it.
+- **Several URLs:** different projects are done in parallel; the parts of one project never are.
+  1. Run `prepare` for every URL, each in its own folder. The ones that print `STOP` go straight to the report.
+  2. Start one subagent per project, all in the same message, at most 8 at a time; when one finishes, start the next project. A project with one file is also done in a subagent, with this prompt: "Use the `review` skill (`translate` for a translation) of the wordpress-translator-es plugin on <file>. Follow it fully. Answer only with the path of the file it gives, the number of changes and its doubts."
+  3. For a project with several parts, start only its first part. Start each next part when the previous one finishes, without waiting for the other projects, and run `merge` after the last one.
+  4. When all the projects are done, check the results and give one report.
 - **Stable and dev of the same plugin:** they share translations; what is done in one appears in the other. If both are given, or the URL is one of them, count the strings of both and do only the one with more. Say so in the report.
 - **A URL unlike the rest** (the locale page of a project, no status filter, the project root): count the waiting or untranslated strings of each sub-project with the export URL (`…/<sub-project>/es/default/export-translations/?filters%5Bstatus%5D=waiting&format=po`, the number of `msgid` lines minus one). If only one sub-project has strings, do it and say so. If there are several, ask which ones. For translations, do the plugin (stable) and leave the readme out unless the moderator asks for it.
 
