@@ -71,7 +71,6 @@ Haiku sometimes gets the Después link wrong (without the user): always give the
 
 - `python3 skill/scripts/dev_tools.py glossary-update`: refresh the official glossary export.
 - `python3 skill/package.py`: regenerate the skills and the `dist/` zips after any change in `resources/` or the scripts, and commit.
-- `node polyglots/rules/tests/newtest.js polyglots/rules/es_ES.yaml`: rule tests (last result: ok 21, bad 0).
 - Reading `.po` files: polib is not installed; use `parse()` and `key_of()` from `skill/scripts/po_tool.py`.
 
 ## Current state

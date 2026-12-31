@@ -64,13 +64,6 @@ A central WordPress Polyglots repository (not the es one) with the general instr
 
 When a contributor uploads a batch like torlann (machine translation without consistency, hallucinations, glossary and style guide ignored, many strings copied in English), the tools must flag it and recommend rejecting it **before** spending a model review. Candidate signals, all cheap scripts: share of strings identical to the source, `lint` hints per string, formal register («usted»), inconsistent translations of the same source term, length ratios. Not for the current stage.
 
-### polyglots
-
-- Rules: `polyglots/rules/es_ES.yaml`, 44 mistakes and 33 patterns, guidance at 1444 / 1500 characters. Tests pass (21 cases).
-- Calibration log covers rounds 1 and 2.
-- Local models: Ollama quality is not good enough yet for unsupervised translation; usable for pre-translation. Comparison material in `polyglots/local-models/` (empty Visualizer `.po` and a Haiku reference translation **not approved by a human**). Better: export one or two approved es projects, empty them and measure against them (glossary, informal register, placeholders, exact match).
-- `polyglots` and Ollama may run on a different machine from this repository (a GPU is needed for local models).
-
 ### skill
 
 - Two plugins: `wordpress-translator-es/` (base skills) and `wordpress-polyglots-es/` (workflow), developed from `skill/` and `resources/` with `skill/package.py`, which merges the team's overrides into the glossary. The skills never download the glossary: the maintainer refreshes `resources/glossary.csv` with `dev_tools.py glossary-update` and packages again.
