@@ -20,4 +20,4 @@ First read `production.md` in this skill's folder and follow it: it says how to 
 3. If it names several parts, do exactly what it prints: one subagent per part, one after another (the parts of one project never in parallel), each using the `review` skill on its part; then `merge`.
 
    Every subagent uses the model Haiku (`model: haiku`), whatever the model of this conversation. No file or part is ever done in this conversation, so that each one starts with a clean context. The user asking for this review is already the request for these subagents: start them without asking for permission.
-4. Answer as the `review` skill says (the merged file and the doubts of all the parts), and add the links that `prepare` printed, in the report format of `production.md`.
+4. Answer only with the report of `production.md`, with the links that `prepare` printed and the doubts of all the parts. Hand over the file as the subagents leave it.

@@ -20,12 +20,10 @@ The links need the moderator's wordpress.org username. `prepare` prints them wit
 
 ## Checking the result
 
-When the skill gives the file, check it before answering:
+The file goes to the moderator exactly as the subagents leave it. Do not read their changes one by one, and do not drop, reword, add or unify any, not even to improve them or to make projects consistent: the moderator does the review. Only two things are checked:
 
-- **Translator's localized URLs:** if the review changed a URL the translator had localized (an `/es/` page, another domain), fetch both with `curl -sI`. If the translator's page is a real Spanish page, keep it. If it redirects to the original one, the change is right.
+- **Translator's localized URLs:** if the review changed a URL the translator had localized (an `/es/` page, another domain), fetch both with `curl -sI`. If the translator's page is a real Spanish page, keep it. If it redirects to the original one, the change is right. Putting back a real Spanish page is the only edit you ever make to a file.
 - **Doubts:** do not look anything up. Work with the strings, the guide and the glossary you have; never download the project's translations or the plugin's code. Ask only the doubts that are really the moderator's.
-- **Changes you can apply without asking**: an explicit prohibition of the glossary, a mandatory term of the glossary, a localized URL you checked, an obvious error of sense. Accept the translator's wording when it is correct, even if you would say it differently.
-- **Changes to undo:** changes that only reflect taste, and changes that break what the source does on purpose (strings deliberately in another language, codes or abbreviations the translator localized correctly, such as a draw mark «D» → «E»).
 
 ## Rejecting the whole batch
 
@@ -62,7 +60,7 @@ In Spanish, with this structure. One block per file, with the number of changed 
 - **Rechazo:** <reject URL>
 ```
 
-Leave out the sections that are empty. Quote strings by their source text, never by entry numbers (they differ in Poedit and GlotPress). Put every final file in `rounds/output/`, named after its round (`NNN-<project>-corrected.po` for a review, `NNN-<project>-es_ES.po` for a translation), and say that it is there.
+Leave out the sections that are empty. Add nothing that is not in this structure, except the doubts that are really the moderator's: no summary of the changes, no comments on their quality, no list of what you checked. The same goes for the messages while the subagents work: at most, which projects are finished, and any question you need answered. Quote strings by their source text, never by entry numbers (they differ in Poedit and GlotPress). Put every final file in `rounds/output/`, named after its round (`NNN-<project>-corrected.po` for a review, `NNN-<project>-es_ES.po` for a translation), and say that it is there.
 
 ## After the import
 

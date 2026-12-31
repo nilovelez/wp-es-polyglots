@@ -75,13 +75,13 @@ Haiku sometimes gets the Después link wrong (without the user): always give the
 
 ## Current state
 
-Last updated: 2026-12-28.
+Last updated: 2026-12-31.
 
-- Plugins at 0.4.3: the round report gives only links and real doubts; several URLs are done in parallel (one subagent per project, at most 8; the parts of one project one after another); every file is done by a Haiku subagent, whatever the model of the session. `dist/` is current.
-- **Not tested yet with a full batch:** the parallel subagents. The first batch of the review session is the test.
+- Plugins at 0.4.4: the coordinating session hands over Haiku's files untouched and gives only the report (0.4.3 let it audit and rewrite them); the round report gives only links and real doubts; several URLs are done in parallel (one subagent per project, at most 8; the parts of one project one after another); every file is done by a Haiku subagent, whatever the model of the session. `dist/` is current.
+- Tested with 0.4.3 in the review session: seven Haiku subagents in parallel, parts of one project in order, merge of two parts. **Not tested yet:** that with 0.4.4 the session leaves the files untouched.
 - **Last round used: 943.** The next one is 944.
 - `rounds/output/` is empty: everything delivered was imported or rejected.
-- **Next step: two sessions.** The moderator splits the work: one session develops and maintains the skills (this repository), and a separate one only reviews and is closed often, so that it does not accumulate context. How the review session is set up is still to be decided.
+- **Two sessions.** The moderator splits the work: one session develops and maintains the skills (this repository), and a separate one only reviews and is closed often, so that it does not accumulate context. The review session runs in its own folder with only the two plugins installed, and numbers its rounds from 001.
 
 ## Open items
 
